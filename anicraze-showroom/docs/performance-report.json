@@ -1,0 +1,109 @@
+{
+  "scripts": [
+    {
+      "file": "dist/assets/CatalogueDetail-C2AoLva1.js",
+      "bytes": 3138,
+      "gzipBytes": 1370
+    },
+    {
+      "file": "dist/assets/Home-mOYi9pBi.js",
+      "bytes": 12021,
+      "gzipBytes": 4033
+    },
+    {
+      "file": "dist/assets/PreviewPages-D6skdiJs.js",
+      "bytes": 10864,
+      "gzipBytes": 3806
+    },
+    {
+      "file": "dist/assets/Products-wz8-z1IC.js",
+      "bytes": 8034,
+      "gzipBytes": 3024
+    },
+    {
+      "file": "dist/assets/arrow-down-mdy0Xu_6.js",
+      "bytes": 333,
+      "gzipBytes": 267
+    },
+    {
+      "file": "dist/assets/catalogue-DMOMBHUD.js",
+      "bytes": 68467,
+      "gzipBytes": 7656
+    },
+    {
+      "file": "dist/assets/index-DFipmdjb.js",
+      "bytes": 9021,
+      "gzipBytes": 3552
+    },
+    {
+      "file": "dist/assets/index-DWONp_HU.js",
+      "bytes": 272458,
+      "gzipBytes": 86607
+    },
+    {
+      "file": "dist/assets/locations-UAwpG31J.js",
+      "bytes": 8332,
+      "gzipBytes": 2471
+    },
+    {
+      "file": "dist/assets/motion-C8IefbVz.js",
+      "bytes": 114874,
+      "gzipBytes": 45252
+    },
+    {
+      "file": "dist/assets/showroom-3d-DnyRax9m.js",
+      "bytes": 877255,
+      "gzipBytes": 235504
+    }
+  ],
+  "images": {
+    "count": 192,
+    "totalBytes": 9429713,
+    "largest": [
+      {
+        "file": "dist/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-831w.webp",
+        "bytes": 206464
+      },
+      {
+        "file": "dist/hero/tanjiro-kamado-ee2ab422e2-1098w.webp",
+        "bytes": 147144
+      },
+      {
+        "file": "dist/catalogue/marvel-six-figure-collection-b64e6b1df8-894w.webp",
+        "bytes": 134840
+      },
+      {
+        "file": "dist/catalogue/dragon-ball-miniature-figure-collection-01978612fc-800w.webp",
+        "bytes": 126910
+      },
+      {
+        "file": "dist/catalogue/dragon-ball-miniature-figure-collection-01978612fc-760w.webp",
+        "bytes": 120432
+      }
+    ]
+  },
+  "heroCriticalAssets": {
+    "files": [
+      {
+        "file": "dist/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+        "bytes": 53390
+      },
+      {
+        "file": "dist/brand/logo.webp",
+        "bytes": 31070
+      },
+      {
+        "file": "dist/brand/geist.woff2",
+        "bytes": 29400
+      }
+    ],
+    "totalBytes": 113860
+  },
+  "assetsOver1MB": [],
+  "limits": [
+    "Sizes are file bytes / calculated gzip, not a claim about Hostinger compression.",
+    "The 3D chunk is lazy-loaded and remains the largest dependency.",
+    "60 FPS is a target, not certified by software-rendered local Chrome.",
+    "All responsive exports and older first-milestone derivatives contribute to static build size; browsers do not request them all. Actual route requests are measured by catalogue-qa.mjs."
+  ]
+}

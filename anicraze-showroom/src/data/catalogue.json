@@ -1,0 +1,3735 @@
+{
+  "version": 1,
+  "sourceCount": 64,
+  "products": [
+    {
+      "id": "nezuko-kamado",
+      "slug": "nezuko-kamado",
+      "name": "Nezuko Kamado · dynamic pose",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 1,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.08.59.jpeg",
+          "src": "/catalogue/nezuko-kamado-70783fcc25-412w.webp",
+          "thumbnail": "/catalogue/nezuko-kamado-70783fcc25-245w.webp",
+          "card": "/catalogue/nezuko-kamado-70783fcc25-412w.webp",
+          "detail": "/catalogue/nezuko-kamado-70783fcc25-412w.webp",
+          "width": 412,
+          "height": 605,
+          "aspectRatio": 0.680992,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/nezuko-kamado-70783fcc25-245w.webp",
+              "width": 245,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/nezuko-kamado-70783fcc25-412w.webp",
+              "width": 412,
+              "height": 605
+            }
+          ],
+          "alt": "Nezuko Kamado · dynamic pose — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.680992,
+      "heroId": "nezuko-kamado"
+    },
+    {
+      "id": "monkey-d-luffy",
+      "slug": "monkey-d-luffy",
+      "name": "Monkey D. Luffy · seated cross-legged",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 2,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.00.jpeg",
+          "src": "/catalogue/monkey-d-luffy-4e4d528608-638w.webp",
+          "thumbnail": "/catalogue/monkey-d-luffy-4e4d528608-327w.webp",
+          "card": "/catalogue/monkey-d-luffy-4e4d528608-638w.webp",
+          "detail": "/catalogue/monkey-d-luffy-4e4d528608-638w.webp",
+          "width": 638,
+          "height": 702,
+          "aspectRatio": 0.908832,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/monkey-d-luffy-4e4d528608-327w.webp",
+              "width": 327,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/monkey-d-luffy-4e4d528608-638w.webp",
+              "width": 638,
+              "height": 702
+            }
+          ],
+          "alt": "Monkey D. Luffy · seated cross-legged — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.908832,
+      "heroId": "monkey-d-luffy"
+    },
+    {
+      "id": "vegeta-blue-haired-energy-pose",
+      "slug": "vegeta-blue-haired-energy-pose",
+      "name": "Vegeta · blue-haired energy pose",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 3,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.01.jpeg",
+          "src": "/catalogue/vegeta-blue-haired-energy-pose-f52d68d103-585w.webp",
+          "thumbnail": "/catalogue/vegeta-blue-haired-energy-pose-f52d68d103-203w.webp",
+          "card": "/catalogue/vegeta-blue-haired-energy-pose-f52d68d103-429w.webp",
+          "detail": "/catalogue/vegeta-blue-haired-energy-pose-f52d68d103-585w.webp",
+          "width": 585,
+          "height": 1037,
+          "aspectRatio": 0.564127,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/vegeta-blue-haired-energy-pose-f52d68d103-203w.webp",
+              "width": 203,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/vegeta-blue-haired-energy-pose-f52d68d103-429w.webp",
+              "width": 429,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/vegeta-blue-haired-energy-pose-f52d68d103-585w.webp",
+              "width": 585,
+              "height": 1037
+            }
+          ],
+          "alt": "Vegeta · blue-haired energy pose — supplied action figures photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.564127
+    },
+    {
+      "id": "goku-black-haired-energy-pose",
+      "slug": "goku-black-haired-energy-pose",
+      "name": "Goku · black-haired energy pose",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 4,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.02 (1).jpeg",
+          "src": "/catalogue/goku-black-haired-energy-pose-17bb2f35cb-520w.webp",
+          "thumbnail": "/catalogue/goku-black-haired-energy-pose-17bb2f35cb-182w.webp",
+          "card": "/catalogue/goku-black-haired-energy-pose-17bb2f35cb-384w.webp",
+          "detail": "/catalogue/goku-black-haired-energy-pose-17bb2f35cb-520w.webp",
+          "width": 520,
+          "height": 1029,
+          "aspectRatio": 0.505345,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/goku-black-haired-energy-pose-17bb2f35cb-182w.webp",
+              "width": 182,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/goku-black-haired-energy-pose-17bb2f35cb-384w.webp",
+              "width": 384,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/goku-black-haired-energy-pose-17bb2f35cb-520w.webp",
+              "width": 520,
+              "height": 1029
+            }
+          ],
+          "alt": "Goku · black-haired energy pose — supplied action figures photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.505345
+    },
+    {
+      "id": "goku-ultra-instinct",
+      "slug": "goku-ultra-instinct",
+      "name": "Goku · Ultra Instinct",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 5,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.02.jpeg",
+          "src": "/catalogue/goku-ultra-instinct-ea5dea4c84-576w.webp",
+          "thumbnail": "/catalogue/goku-ultra-instinct-ea5dea4c84-182w.webp",
+          "card": "/catalogue/goku-ultra-instinct-ea5dea4c84-384w.webp",
+          "detail": "/catalogue/goku-ultra-instinct-ea5dea4c84-576w.webp",
+          "width": 576,
+          "height": 1139,
+          "aspectRatio": 0.505707,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/goku-ultra-instinct-ea5dea4c84-182w.webp",
+              "width": 182,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/goku-ultra-instinct-ea5dea4c84-384w.webp",
+              "width": 384,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/goku-ultra-instinct-ea5dea4c84-576w.webp",
+              "width": 576,
+              "height": 1139
+            }
+          ],
+          "alt": "Goku · Ultra Instinct — supplied action figures photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.505707,
+      "heroId": "goku-ultra-instinct"
+    },
+    {
+      "id": "monkey-d-luffy-white-shirt-seated",
+      "slug": "monkey-d-luffy-white-shirt-seated",
+      "name": "Monkey D. Luffy · white shirt seated",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 6,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.03 (1).jpeg",
+          "src": "/catalogue/monkey-d-luffy-white-shirt-seated-1ad22b397c-388w.webp",
+          "thumbnail": "/catalogue/monkey-d-luffy-white-shirt-seated-1ad22b397c-205w.webp",
+          "card": "/catalogue/monkey-d-luffy-white-shirt-seated-1ad22b397c-388w.webp",
+          "detail": "/catalogue/monkey-d-luffy-white-shirt-seated-1ad22b397c-388w.webp",
+          "width": 388,
+          "height": 682,
+          "aspectRatio": 0.568915,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/monkey-d-luffy-white-shirt-seated-1ad22b397c-205w.webp",
+              "width": 205,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/monkey-d-luffy-white-shirt-seated-1ad22b397c-388w.webp",
+              "width": 388,
+              "height": 682
+            }
+          ],
+          "alt": "Monkey D. Luffy · white shirt seated — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.568915
+    },
+    {
+      "id": "monkey-d-luffy-red-shirt-seated",
+      "slug": "monkey-d-luffy-red-shirt-seated",
+      "name": "Monkey D. Luffy · red shirt seated",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 7,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.03 (2).jpeg",
+          "src": "/catalogue/monkey-d-luffy-red-shirt-seated-27230d5a85-493w.webp",
+          "thumbnail": "/catalogue/monkey-d-luffy-red-shirt-seated-27230d5a85-291w.webp",
+          "card": "/catalogue/monkey-d-luffy-red-shirt-seated-27230d5a85-493w.webp",
+          "detail": "/catalogue/monkey-d-luffy-red-shirt-seated-27230d5a85-493w.webp",
+          "width": 493,
+          "height": 610,
+          "aspectRatio": 0.808197,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/monkey-d-luffy-red-shirt-seated-27230d5a85-291w.webp",
+              "width": 291,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/monkey-d-luffy-red-shirt-seated-27230d5a85-493w.webp",
+              "width": 493,
+              "height": 610
+            }
+          ],
+          "alt": "Monkey D. Luffy · red shirt seated — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.808197
+    },
+    {
+      "id": "monkey-d-luffy-blue-shirt-seated",
+      "slug": "monkey-d-luffy-blue-shirt-seated",
+      "name": "Monkey D. Luffy · blue shirt seated",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 8,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.03.jpeg",
+          "src": "/catalogue/monkey-d-luffy-blue-shirt-seated-a0d251e801-433w.webp",
+          "thumbnail": "/catalogue/monkey-d-luffy-blue-shirt-seated-a0d251e801-241w.webp",
+          "card": "/catalogue/monkey-d-luffy-blue-shirt-seated-a0d251e801-433w.webp",
+          "detail": "/catalogue/monkey-d-luffy-blue-shirt-seated-a0d251e801-433w.webp",
+          "width": 433,
+          "height": 646,
+          "aspectRatio": 0.670279,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/monkey-d-luffy-blue-shirt-seated-a0d251e801-241w.webp",
+              "width": 241,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/monkey-d-luffy-blue-shirt-seated-a0d251e801-433w.webp",
+              "width": 433,
+              "height": 646
+            }
+          ],
+          "alt": "Monkey D. Luffy · blue shirt seated — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.670279
+    },
+    {
+      "id": "goku-standing-black-haired-figure",
+      "slug": "goku-standing-black-haired-figure",
+      "name": "Goku · standing black-haired figure",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 9,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.04 (1).jpeg",
+          "src": "/catalogue/goku-standing-black-haired-figure-3ce230a619-434w.webp",
+          "thumbnail": "/catalogue/goku-standing-black-haired-figure-3ce230a619-146w.webp",
+          "card": "/catalogue/goku-standing-black-haired-figure-3ce230a619-307w.webp",
+          "detail": "/catalogue/goku-standing-black-haired-figure-3ce230a619-434w.webp",
+          "width": 434,
+          "height": 1073,
+          "aspectRatio": 0.404473,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/goku-standing-black-haired-figure-3ce230a619-146w.webp",
+              "width": 146,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/goku-standing-black-haired-figure-3ce230a619-307w.webp",
+              "width": 307,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/goku-standing-black-haired-figure-3ce230a619-434w.webp",
+              "width": 434,
+              "height": 1073
+            }
+          ],
+          "alt": "Goku · standing black-haired figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.404473
+    },
+    {
+      "id": "kakashi-hatake",
+      "slug": "kakashi-hatake",
+      "name": "Kakashi Hatake · lightning pose",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 10,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.04 (2).jpeg",
+          "src": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+          "thumbnail": "/catalogue/kakashi-hatake-10fdb2d04b-252w.webp",
+          "card": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+          "detail": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+          "width": 492,
+          "height": 704,
+          "aspectRatio": 0.698864,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/kakashi-hatake-10fdb2d04b-252w.webp",
+              "width": 252,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+              "width": 492,
+              "height": 704
+            }
+          ],
+          "alt": "Kakashi Hatake · lightning pose — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.698864,
+      "heroId": "kakashi-hatake"
+    },
+    {
+      "id": "boa-hancock-seated-figure",
+      "slug": "boa-hancock-seated-figure",
+      "name": "Boa Hancock · seated figure",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 11,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.04.jpeg",
+          "src": "/catalogue/boa-hancock-seated-figure-ea8feffcb8-563w.webp",
+          "thumbnail": "/catalogue/boa-hancock-seated-figure-ea8feffcb8-217w.webp",
+          "card": "/catalogue/boa-hancock-seated-figure-ea8feffcb8-458w.webp",
+          "detail": "/catalogue/boa-hancock-seated-figure-ea8feffcb8-563w.webp",
+          "width": 563,
+          "height": 935,
+          "aspectRatio": 0.602139,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/boa-hancock-seated-figure-ea8feffcb8-217w.webp",
+              "width": 217,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/boa-hancock-seated-figure-ea8feffcb8-458w.webp",
+              "width": 458,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/boa-hancock-seated-figure-ea8feffcb8-563w.webp",
+              "width": 563,
+              "height": 935
+            }
+          ],
+          "alt": "Boa Hancock · seated figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.602139
+    },
+    {
+      "id": "dragon-ball-miniature-figure-collection",
+      "slug": "dragon-ball-miniature-figure-collection",
+      "name": "Dragon Ball miniature figure collection",
+      "franchise": "Dragon Ball",
+      "category": "Figure Sets",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 12,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.05 (1).jpeg",
+          "src": "/catalogue/dragon-ball-miniature-figure-collection-01978612fc-800w.webp",
+          "thumbnail": "/catalogue/dragon-ball-miniature-figure-collection-01978612fc-360w.webp",
+          "card": "/catalogue/dragon-ball-miniature-figure-collection-01978612fc-760w.webp",
+          "detail": "/catalogue/dragon-ball-miniature-figure-collection-01978612fc-800w.webp",
+          "width": 800,
+          "height": 800,
+          "aspectRatio": 1.0,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/dragon-ball-miniature-figure-collection-01978612fc-360w.webp",
+              "width": 360,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/dragon-ball-miniature-figure-collection-01978612fc-760w.webp",
+              "width": 760,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/dragon-ball-miniature-figure-collection-01978612fc-800w.webp",
+              "width": 800,
+              "height": 800
+            }
+          ],
+          "alt": "Dragon Ball miniature figure collection — supplied figure sets photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 1.0,
+      "description": "Explore this supplied collection photograph. Ask us to confirm individual pieces, included accessories, and current availability; display props and the number of items pictured are not a package or stock promise."
+    },
+    {
+      "id": "naruto-uzumaki",
+      "slug": "naruto-uzumaki",
+      "name": "Naruto Uzumaki · Rasengan pose",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 13,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.05.jpeg",
+          "src": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+          "thumbnail": "/catalogue/naruto-uzumaki-8f44533ec4-248w.webp",
+          "card": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+          "detail": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+          "width": 476,
+          "height": 691,
+          "aspectRatio": 0.688857,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/naruto-uzumaki-8f44533ec4-248w.webp",
+              "width": 248,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+              "width": 476,
+              "height": 691
+            }
+          ],
+          "alt": "Naruto Uzumaki · Rasengan pose — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.688857,
+      "heroId": "naruto-uzumaki"
+    },
+    {
+      "id": "akaza-standing-figure",
+      "slug": "akaza-standing-figure",
+      "name": "Akaza · standing figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 14,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.06 (1).jpeg",
+          "src": "/catalogue/akaza-standing-figure-470fb6c802-429w.webp",
+          "thumbnail": "/catalogue/akaza-standing-figure-470fb6c802-161w.webp",
+          "card": "/catalogue/akaza-standing-figure-470fb6c802-340w.webp",
+          "detail": "/catalogue/akaza-standing-figure-470fb6c802-429w.webp",
+          "width": 429,
+          "height": 960,
+          "aspectRatio": 0.446875,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/akaza-standing-figure-470fb6c802-161w.webp",
+              "width": 161,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/akaza-standing-figure-470fb6c802-340w.webp",
+              "width": 340,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/akaza-standing-figure-470fb6c802-429w.webp",
+              "width": 429,
+              "height": 960
+            }
+          ],
+          "alt": "Akaza · standing figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.446875
+    },
+    {
+      "id": "nezuko-kamado-standing-figure",
+      "slug": "nezuko-kamado-standing-figure",
+      "name": "Nezuko Kamado · standing figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 15,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.06 (2).jpeg",
+          "src": "/catalogue/nezuko-kamado-standing-figure-0b37b4e851-494w.webp",
+          "thumbnail": "/catalogue/nezuko-kamado-standing-figure-0b37b4e851-186w.webp",
+          "card": "/catalogue/nezuko-kamado-standing-figure-0b37b4e851-393w.webp",
+          "detail": "/catalogue/nezuko-kamado-standing-figure-0b37b4e851-494w.webp",
+          "width": 494,
+          "height": 956,
+          "aspectRatio": 0.516736,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/nezuko-kamado-standing-figure-0b37b4e851-186w.webp",
+              "width": 186,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/nezuko-kamado-standing-figure-0b37b4e851-393w.webp",
+              "width": 393,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/nezuko-kamado-standing-figure-0b37b4e851-494w.webp",
+              "width": 494,
+              "height": 956
+            }
+          ],
+          "alt": "Nezuko Kamado · standing figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.516736
+    },
+    {
+      "id": "akaza-fighting-stance",
+      "slug": "akaza-fighting-stance",
+      "name": "Akaza · fighting stance",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 16,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.06.jpeg",
+          "src": "/catalogue/akaza-fighting-stance-917de3e690-793w.webp",
+          "thumbnail": "/catalogue/akaza-fighting-stance-917de3e690-306w.webp",
+          "card": "/catalogue/akaza-fighting-stance-917de3e690-646w.webp",
+          "detail": "/catalogue/akaza-fighting-stance-917de3e690-793w.webp",
+          "width": 793,
+          "height": 933,
+          "aspectRatio": 0.849946,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/akaza-fighting-stance-917de3e690-306w.webp",
+              "width": 306,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/akaza-fighting-stance-917de3e690-646w.webp",
+              "width": 646,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/akaza-fighting-stance-917de3e690-793w.webp",
+              "width": 793,
+              "height": 933
+            }
+          ],
+          "alt": "Akaza · fighting stance — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.849946
+    },
+    {
+      "id": "zenitsu-agatsuma-standing-figure",
+      "slug": "zenitsu-agatsuma-standing-figure",
+      "name": "Zenitsu Agatsuma · standing figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 17,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.07 (1).jpeg",
+          "src": "/catalogue/zenitsu-agatsuma-standing-figure-e0c87d3924-402w.webp",
+          "thumbnail": "/catalogue/zenitsu-agatsuma-standing-figure-e0c87d3924-164w.webp",
+          "card": "/catalogue/zenitsu-agatsuma-standing-figure-e0c87d3924-346w.webp",
+          "detail": "/catalogue/zenitsu-agatsuma-standing-figure-e0c87d3924-402w.webp",
+          "width": 402,
+          "height": 882,
+          "aspectRatio": 0.455782,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/zenitsu-agatsuma-standing-figure-e0c87d3924-164w.webp",
+              "width": 164,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/zenitsu-agatsuma-standing-figure-e0c87d3924-346w.webp",
+              "width": 346,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/zenitsu-agatsuma-standing-figure-e0c87d3924-402w.webp",
+              "width": 402,
+              "height": 882
+            }
+          ],
+          "alt": "Zenitsu Agatsuma · standing figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.455782
+    },
+    {
+      "id": "kyojuro-rengoku",
+      "slug": "kyojuro-rengoku",
+      "name": "Kyojuro Rengoku · standing figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 18,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.07.jpeg",
+          "src": "/catalogue/kyojuro-rengoku-17d7aa486c-564w.webp",
+          "thumbnail": "/catalogue/kyojuro-rengoku-17d7aa486c-200w.webp",
+          "card": "/catalogue/kyojuro-rengoku-17d7aa486c-421w.webp",
+          "detail": "/catalogue/kyojuro-rengoku-17d7aa486c-564w.webp",
+          "width": 564,
+          "height": 1017,
+          "aspectRatio": 0.554572,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/kyojuro-rengoku-17d7aa486c-200w.webp",
+              "width": 200,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/kyojuro-rengoku-17d7aa486c-421w.webp",
+              "width": 421,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/kyojuro-rengoku-17d7aa486c-564w.webp",
+              "width": 564,
+              "height": 1017
+            }
+          ],
+          "alt": "Kyojuro Rengoku · standing figure — supplied action figures photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.554572,
+      "heroId": "kyojuro-rengoku"
+    },
+    {
+      "id": "lionel-messi-argentina-kit",
+      "slug": "lionel-messi-argentina-kit",
+      "name": "Lionel Messi · Argentina kit",
+      "franchise": "Football",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 19,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.08 (1).jpeg",
+          "src": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-476w.webp",
+          "thumbnail": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-162w.webp",
+          "card": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-343w.webp",
+          "detail": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-476w.webp",
+          "width": 476,
+          "height": 1056,
+          "aspectRatio": 0.450758,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-162w.webp",
+              "width": 162,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-343w.webp",
+              "width": 343,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-476w.webp",
+              "width": 476,
+              "height": 1056
+            }
+          ],
+          "alt": "Lionel Messi · Argentina kit — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.450758
+    },
+    {
+      "id": "tanjiro-kamado-sword-on-shoulder-pose",
+      "slug": "tanjiro-kamado-sword-on-shoulder-pose",
+      "name": "Tanjiro Kamado · sword-on-shoulder pose",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 20,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.08.jpeg",
+          "src": "/catalogue/tanjiro-kamado-sword-on-shoulder-pose-ef64e660d8-521w.webp",
+          "thumbnail": "/catalogue/tanjiro-kamado-sword-on-shoulder-pose-ef64e660d8-216w.webp",
+          "card": "/catalogue/tanjiro-kamado-sword-on-shoulder-pose-ef64e660d8-456w.webp",
+          "detail": "/catalogue/tanjiro-kamado-sword-on-shoulder-pose-ef64e660d8-521w.webp",
+          "width": 521,
+          "height": 868,
+          "aspectRatio": 0.60023,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/tanjiro-kamado-sword-on-shoulder-pose-ef64e660d8-216w.webp",
+              "width": 216,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/tanjiro-kamado-sword-on-shoulder-pose-ef64e660d8-456w.webp",
+              "width": 456,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/tanjiro-kamado-sword-on-shoulder-pose-ef64e660d8-521w.webp",
+              "width": 521,
+              "height": 868
+            }
+          ],
+          "alt": "Tanjiro Kamado · sword-on-shoulder pose — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.60023
+    },
+    {
+      "id": "cristiano-ronaldo-yellow-kit",
+      "slug": "cristiano-ronaldo-yellow-kit",
+      "name": "Cristiano Ronaldo · yellow kit",
+      "franchise": "Football",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 21,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.09 (1).jpeg",
+          "src": "/catalogue/cristiano-ronaldo-yellow-kit-b4eebd8d64-429w.webp",
+          "thumbnail": "/catalogue/cristiano-ronaldo-yellow-kit-b4eebd8d64-156w.webp",
+          "card": "/catalogue/cristiano-ronaldo-yellow-kit-b4eebd8d64-328w.webp",
+          "detail": "/catalogue/cristiano-ronaldo-yellow-kit-b4eebd8d64-429w.webp",
+          "width": 429,
+          "height": 993,
+          "aspectRatio": 0.432024,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/cristiano-ronaldo-yellow-kit-b4eebd8d64-156w.webp",
+              "width": 156,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/cristiano-ronaldo-yellow-kit-b4eebd8d64-328w.webp",
+              "width": 328,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/cristiano-ronaldo-yellow-kit-b4eebd8d64-429w.webp",
+              "width": 429,
+              "height": 993
+            }
+          ],
+          "alt": "Cristiano Ronaldo · yellow kit — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.432024
+    },
+    {
+      "id": "lionel-messi-pink-kit",
+      "slug": "lionel-messi-pink-kit",
+      "name": "Lionel Messi · pink kit",
+      "franchise": "Football",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 22,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.09.jpeg",
+          "src": "/catalogue/lionel-messi-pink-kit-22dddb01de-483w.webp",
+          "thumbnail": "/catalogue/lionel-messi-pink-kit-22dddb01de-153w.webp",
+          "card": "/catalogue/lionel-messi-pink-kit-22dddb01de-323w.webp",
+          "detail": "/catalogue/lionel-messi-pink-kit-22dddb01de-483w.webp",
+          "width": 483,
+          "height": 1136,
+          "aspectRatio": 0.425176,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/lionel-messi-pink-kit-22dddb01de-153w.webp",
+              "width": 153,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/lionel-messi-pink-kit-22dddb01de-323w.webp",
+              "width": 323,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/lionel-messi-pink-kit-22dddb01de-483w.webp",
+              "width": 483,
+              "height": 1136
+            }
+          ],
+          "alt": "Lionel Messi · pink kit — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.425176
+    },
+    {
+      "id": "wolverine-articulated-figure",
+      "slug": "wolverine-articulated-figure",
+      "name": "Wolverine · articulated figure",
+      "franchise": "Marvel",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 23,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.10 (1).jpeg",
+          "src": "/catalogue/wolverine-articulated-figure-3a95e06278-453w.webp",
+          "thumbnail": "/catalogue/wolverine-articulated-figure-3a95e06278-186w.webp",
+          "card": "/catalogue/wolverine-articulated-figure-3a95e06278-393w.webp",
+          "detail": "/catalogue/wolverine-articulated-figure-3a95e06278-453w.webp",
+          "width": 453,
+          "height": 876,
+          "aspectRatio": 0.517123,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/wolverine-articulated-figure-3a95e06278-186w.webp",
+              "width": 186,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/wolverine-articulated-figure-3a95e06278-393w.webp",
+              "width": 393,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/wolverine-articulated-figure-3a95e06278-453w.webp",
+              "width": 453,
+              "height": 876
+            }
+          ],
+          "alt": "Wolverine · articulated figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.517123
+    },
+    {
+      "id": "cristiano-ronaldo-portugal-kit",
+      "slug": "cristiano-ronaldo-portugal-kit",
+      "name": "Cristiano Ronaldo · Portugal kit",
+      "franchise": "Football",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 24,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.10.jpeg",
+          "src": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-419w.webp",
+          "thumbnail": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-155w.webp",
+          "card": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-327w.webp",
+          "detail": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-419w.webp",
+          "width": 419,
+          "height": 973,
+          "aspectRatio": 0.430627,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-155w.webp",
+              "width": 155,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-327w.webp",
+              "width": 327,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-419w.webp",
+              "width": 419,
+              "height": 973
+            }
+          ],
+          "alt": "Cristiano Ronaldo · Portugal kit — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.430627
+    },
+    {
+      "id": "zenitsu-agatsuma-lightning-pose-with-box",
+      "slug": "zenitsu-agatsuma-lightning-pose-with-box",
+      "name": "Zenitsu Agatsuma · lightning pose with box",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 25,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.11 (1).jpeg",
+          "src": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-554w.webp",
+          "thumbnail": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-360w.webp",
+          "card": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-554w.webp",
+          "detail": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-554w.webp",
+          "width": 554,
+          "height": 389,
+          "aspectRatio": 1.424165,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-360w.webp",
+              "width": 360,
+              "height": 253
+            },
+            {
+              "src": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-554w.webp",
+              "width": 554,
+              "height": 389
+            }
+          ],
+          "alt": "Zenitsu Agatsuma · lightning pose with box — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 1.424165
+    },
+    {
+      "id": "gogeta-red-fur-fusion-figure",
+      "slug": "gogeta-red-fur-fusion-figure",
+      "name": "Gogeta · red-fur fusion figure",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 26,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.11 (2).jpeg",
+          "src": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-593w.webp",
+          "thumbnail": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-208w.webp",
+          "card": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-438w.webp",
+          "detail": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-593w.webp",
+          "width": 593,
+          "height": 1028,
+          "aspectRatio": 0.576848,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-208w.webp",
+              "width": 208,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-438w.webp",
+              "width": 438,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-593w.webp",
+              "width": 593,
+              "height": 1028
+            }
+          ],
+          "alt": "Gogeta · red-fur fusion figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.576848
+    },
+    {
+      "id": "deadpool-articulated-sword-figure",
+      "slug": "deadpool-articulated-sword-figure",
+      "name": "Deadpool · articulated sword figure",
+      "franchise": "Marvel",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 27,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.11.jpeg",
+          "src": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-556w.webp",
+          "thumbnail": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-203w.webp",
+          "card": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-428w.webp",
+          "detail": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-556w.webp",
+          "width": 556,
+          "height": 988,
+          "aspectRatio": 0.562753,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-203w.webp",
+              "width": 203,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-428w.webp",
+              "width": 428,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-556w.webp",
+              "width": 556,
+              "height": 988
+            }
+          ],
+          "alt": "Deadpool · articulated sword figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.562753
+    },
+    {
+      "id": "shin-chan-six-figure-collection",
+      "slug": "shin-chan-six-figure-collection",
+      "name": "Shin-chan · six-figure collection",
+      "franchise": "Shin-chan",
+      "category": "Figure Sets",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 28,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.12 (1).jpeg",
+          "src": "/catalogue/shin-chan-six-figure-collection-b104d86062-1075w.webp",
+          "thumbnail": "/catalogue/shin-chan-six-figure-collection-b104d86062-360w.webp",
+          "card": "/catalogue/shin-chan-six-figure-collection-b104d86062-760w.webp",
+          "detail": "/catalogue/shin-chan-six-figure-collection-b104d86062-1075w.webp",
+          "width": 1075,
+          "height": 296,
+          "aspectRatio": 3.631757,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/shin-chan-six-figure-collection-b104d86062-360w.webp",
+              "width": 360,
+              "height": 99
+            },
+            {
+              "src": "/catalogue/shin-chan-six-figure-collection-b104d86062-760w.webp",
+              "width": 760,
+              "height": 209
+            },
+            {
+              "src": "/catalogue/shin-chan-six-figure-collection-b104d86062-1075w.webp",
+              "width": 1075,
+              "height": 296
+            }
+          ],
+          "alt": "Shin-chan · six-figure collection — supplied figure sets photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 3.631757,
+      "description": "Explore this supplied collection photograph. Ask us to confirm individual pieces, included accessories, and current availability; display props and the number of items pictured are not a package or stock promise."
+    },
+    {
+      "id": "itachi-uchiha-standing-cloak-figure",
+      "slug": "itachi-uchiha-standing-cloak-figure",
+      "name": "Itachi Uchiha · standing cloak figure",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 29,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.12 (2).jpeg",
+          "src": "/catalogue/itachi-uchiha-standing-cloak-figure-d38e5d7ffd-483w.webp",
+          "thumbnail": "/catalogue/itachi-uchiha-standing-cloak-figure-d38e5d7ffd-176w.webp",
+          "card": "/catalogue/itachi-uchiha-standing-cloak-figure-d38e5d7ffd-372w.webp",
+          "detail": "/catalogue/itachi-uchiha-standing-cloak-figure-d38e5d7ffd-483w.webp",
+          "width": 483,
+          "height": 986,
+          "aspectRatio": 0.489858,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/itachi-uchiha-standing-cloak-figure-d38e5d7ffd-176w.webp",
+              "width": 176,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/itachi-uchiha-standing-cloak-figure-d38e5d7ffd-372w.webp",
+              "width": 372,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/itachi-uchiha-standing-cloak-figure-d38e5d7ffd-483w.webp",
+              "width": 483,
+              "height": 986
+            }
+          ],
+          "alt": "Itachi Uchiha · standing cloak figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.489858
+    },
+    {
+      "id": "tanjiro-kamado",
+      "slug": "tanjiro-kamado",
+      "name": "Tanjiro Kamado · water-dragon diorama",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 30,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.12.jpeg",
+          "src": "/catalogue/tanjiro-kamado-873bb3ecba-1229w.webp",
+          "thumbnail": "/catalogue/tanjiro-kamado-873bb3ecba-360w.webp",
+          "card": "/catalogue/tanjiro-kamado-873bb3ecba-760w.webp",
+          "detail": "/catalogue/tanjiro-kamado-873bb3ecba-1229w.webp",
+          "width": 1229,
+          "height": 1191,
+          "aspectRatio": 1.031906,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/tanjiro-kamado-873bb3ecba-360w.webp",
+              "width": 360,
+              "height": 349
+            },
+            {
+              "src": "/catalogue/tanjiro-kamado-873bb3ecba-760w.webp",
+              "width": 760,
+              "height": 737
+            },
+            {
+              "src": "/catalogue/tanjiro-kamado-873bb3ecba-1229w.webp",
+              "width": 1229,
+              "height": 1191
+            }
+          ],
+          "alt": "Tanjiro Kamado · water-dragon diorama — supplied action figures photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 1.031906,
+      "heroId": "tanjiro-kamado"
+    },
+    {
+      "id": "goku-super-saiyan-standing-figure",
+      "slug": "goku-super-saiyan-standing-figure",
+      "name": "Goku · Super Saiyan standing figure",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 31,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.13.jpeg",
+          "src": "/catalogue/goku-super-saiyan-standing-figure-ad0223fade-457w.webp",
+          "thumbnail": "/catalogue/goku-super-saiyan-standing-figure-ad0223fade-158w.webp",
+          "card": "/catalogue/goku-super-saiyan-standing-figure-ad0223fade-333w.webp",
+          "detail": "/catalogue/goku-super-saiyan-standing-figure-ad0223fade-457w.webp",
+          "width": 457,
+          "height": 1043,
+          "aspectRatio": 0.438159,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/goku-super-saiyan-standing-figure-ad0223fade-158w.webp",
+              "width": 158,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/goku-super-saiyan-standing-figure-ad0223fade-333w.webp",
+              "width": 333,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/goku-super-saiyan-standing-figure-ad0223fade-457w.webp",
+              "width": 457,
+              "height": 1043
+            }
+          ],
+          "alt": "Goku · Super Saiyan standing figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.438159
+    },
+    {
+      "id": "toji-fushiguro-blade-pose",
+      "slug": "toji-fushiguro-blade-pose",
+      "name": "Toji Fushiguro · blade pose",
+      "franchise": "Jujutsu Kaisen",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 32,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.00.jpeg",
+          "src": "/catalogue/toji-fushiguro-blade-pose-715d1c96e7-626w.webp",
+          "thumbnail": "/catalogue/toji-fushiguro-blade-pose-715d1c96e7-259w.webp",
+          "card": "/catalogue/toji-fushiguro-blade-pose-715d1c96e7-546w.webp",
+          "detail": "/catalogue/toji-fushiguro-blade-pose-715d1c96e7-626w.webp",
+          "width": 626,
+          "height": 871,
+          "aspectRatio": 0.718714,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/toji-fushiguro-blade-pose-715d1c96e7-259w.webp",
+              "width": 259,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/toji-fushiguro-blade-pose-715d1c96e7-546w.webp",
+              "width": 546,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/toji-fushiguro-blade-pose-715d1c96e7-626w.webp",
+              "width": 626,
+              "height": 871
+            }
+          ],
+          "alt": "Toji Fushiguro · blade pose — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.718714
+    },
+    {
+      "id": "inosuke-hashibira-raised-blade-figure",
+      "slug": "inosuke-hashibira-raised-blade-figure",
+      "name": "Inosuke Hashibira · raised-blade figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 33,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.01.jpeg",
+          "src": "/catalogue/inosuke-hashibira-raised-blade-figure-6b1001d5e0-710w.webp",
+          "thumbnail": "/catalogue/inosuke-hashibira-raised-blade-figure-6b1001d5e0-236w.webp",
+          "card": "/catalogue/inosuke-hashibira-raised-blade-figure-6b1001d5e0-497w.webp",
+          "detail": "/catalogue/inosuke-hashibira-raised-blade-figure-6b1001d5e0-710w.webp",
+          "width": 710,
+          "height": 1085,
+          "aspectRatio": 0.654378,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/inosuke-hashibira-raised-blade-figure-6b1001d5e0-236w.webp",
+              "width": 236,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/inosuke-hashibira-raised-blade-figure-6b1001d5e0-497w.webp",
+              "width": 497,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/inosuke-hashibira-raised-blade-figure-6b1001d5e0-710w.webp",
+              "width": 710,
+              "height": 1085
+            }
+          ],
+          "alt": "Inosuke Hashibira · raised-blade figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.654378
+    },
+    {
+      "id": "gyutaro-green-haired-sickle-figure",
+      "slug": "gyutaro-green-haired-sickle-figure",
+      "name": "Gyutaro · green-haired sickle figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 34,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.02 (1).jpeg",
+          "src": "/catalogue/gyutaro-green-haired-sickle-figure-c0f8390279-694w.webp",
+          "thumbnail": "/catalogue/gyutaro-green-haired-sickle-figure-c0f8390279-196w.webp",
+          "card": "/catalogue/gyutaro-green-haired-sickle-figure-c0f8390279-414w.webp",
+          "detail": "/catalogue/gyutaro-green-haired-sickle-figure-c0f8390279-694w.webp",
+          "width": 694,
+          "height": 1273,
+          "aspectRatio": 0.545169,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/gyutaro-green-haired-sickle-figure-c0f8390279-196w.webp",
+              "width": 196,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/gyutaro-green-haired-sickle-figure-c0f8390279-414w.webp",
+              "width": 414,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/gyutaro-green-haired-sickle-figure-c0f8390279-694w.webp",
+              "width": 694,
+              "height": 1273
+            }
+          ],
+          "alt": "Gyutaro · green-haired sickle figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.545169
+    },
+    {
+      "id": "tengen-uzui-chained-blade-figure",
+      "slug": "tengen-uzui-chained-blade-figure",
+      "name": "Tengen Uzui · chained-blade figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 35,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.02.jpeg",
+          "src": "/catalogue/tengen-uzui-chained-blade-figure-76d11fd7b9-530w.webp",
+          "thumbnail": "/catalogue/tengen-uzui-chained-blade-figure-76d11fd7b9-183w.webp",
+          "card": "/catalogue/tengen-uzui-chained-blade-figure-76d11fd7b9-386w.webp",
+          "detail": "/catalogue/tengen-uzui-chained-blade-figure-76d11fd7b9-530w.webp",
+          "width": 530,
+          "height": 1043,
+          "aspectRatio": 0.50815,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/tengen-uzui-chained-blade-figure-76d11fd7b9-183w.webp",
+              "width": 183,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/tengen-uzui-chained-blade-figure-76d11fd7b9-386w.webp",
+              "width": 386,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/tengen-uzui-chained-blade-figure-76d11fd7b9-530w.webp",
+              "width": 530,
+              "height": 1043
+            }
+          ],
+          "alt": "Tengen Uzui · chained-blade figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.50815
+    },
+    {
+      "id": "striped-demon-warrior-raised-hand",
+      "slug": "striped-demon-warrior-raised-hand",
+      "name": "Striped demon warrior · raised hand",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "uncertain",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 36,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.03 (1).jpeg",
+          "src": "/catalogue/striped-demon-warrior-raised-hand-05d9eeb43d-473w.webp",
+          "thumbnail": "/catalogue/striped-demon-warrior-raised-hand-05d9eeb43d-221w.webp",
+          "card": "/catalogue/striped-demon-warrior-raised-hand-05d9eeb43d-467w.webp",
+          "detail": "/catalogue/striped-demon-warrior-raised-hand-05d9eeb43d-473w.webp",
+          "width": 473,
+          "height": 769,
+          "aspectRatio": 0.615085,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/striped-demon-warrior-raised-hand-05d9eeb43d-221w.webp",
+              "width": 221,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/striped-demon-warrior-raised-hand-05d9eeb43d-467w.webp",
+              "width": 467,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/striped-demon-warrior-raised-hand-05d9eeb43d-473w.webp",
+              "width": 473,
+              "height": 769
+            }
+          ],
+          "alt": "Striped demon warrior · raised hand — supplied action figures photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.615085
+    },
+    {
+      "id": "long-haired-demon-swordsman-purple-blades",
+      "slug": "long-haired-demon-swordsman-purple-blades",
+      "name": "Long-haired demon swordsman · purple blades",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "identityStatus": "uncertain",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 38,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.03.jpeg",
+          "src": "/catalogue/long-haired-demon-swordsman-purple-blades-47a6adf600-552w.webp",
+          "thumbnail": "/catalogue/long-haired-demon-swordsman-purple-blades-47a6adf600-163w.webp",
+          "card": "/catalogue/long-haired-demon-swordsman-purple-blades-47a6adf600-344w.webp",
+          "detail": "/catalogue/long-haired-demon-swordsman-purple-blades-47a6adf600-552w.webp",
+          "width": 552,
+          "height": 1221,
+          "aspectRatio": 0.452088,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/long-haired-demon-swordsman-purple-blades-47a6adf600-163w.webp",
+              "width": 163,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/long-haired-demon-swordsman-purple-blades-47a6adf600-344w.webp",
+              "width": 344,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/long-haired-demon-swordsman-purple-blades-47a6adf600-552w.webp",
+              "width": 552,
+              "height": 1221
+            }
+          ],
+          "alt": "Long-haired demon swordsman · purple blades — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.452088
+    },
+    {
+      "id": "roronoa-zoro",
+      "slug": "roronoa-zoro",
+      "name": "Roronoa Zoro · three-sword diorama",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 39,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.04 (1).jpeg",
+          "src": "/catalogue/roronoa-zoro-0a1678cfaa-1273w.webp",
+          "thumbnail": "/catalogue/roronoa-zoro-0a1678cfaa-360w.webp",
+          "card": "/catalogue/roronoa-zoro-0a1678cfaa-760w.webp",
+          "detail": "/catalogue/roronoa-zoro-0a1678cfaa-1273w.webp",
+          "width": 1273,
+          "height": 1123,
+          "aspectRatio": 1.133571,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/roronoa-zoro-0a1678cfaa-360w.webp",
+              "width": 360,
+              "height": 318
+            },
+            {
+              "src": "/catalogue/roronoa-zoro-0a1678cfaa-760w.webp",
+              "width": 760,
+              "height": 670
+            },
+            {
+              "src": "/catalogue/roronoa-zoro-0a1678cfaa-1273w.webp",
+              "width": 1273,
+              "height": 1123
+            }
+          ],
+          "alt": "Roronoa Zoro · three-sword diorama — supplied action figures photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 1.133571,
+      "heroId": "roronoa-zoro"
+    },
+    {
+      "id": "satoru-gojo-figure-with-box",
+      "slug": "satoru-gojo-figure-with-box",
+      "name": "Satoru Gojo · figure with box",
+      "franchise": "Jujutsu Kaisen",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 41,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.05 (1).jpeg",
+          "src": "/catalogue/satoru-gojo-figure-with-box-129f135c64-1221w.webp",
+          "thumbnail": "/catalogue/satoru-gojo-figure-with-box-129f135c64-360w.webp",
+          "card": "/catalogue/satoru-gojo-figure-with-box-129f135c64-760w.webp",
+          "detail": "/catalogue/satoru-gojo-figure-with-box-129f135c64-1221w.webp",
+          "width": 1221,
+          "height": 1026,
+          "aspectRatio": 1.190058,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/satoru-gojo-figure-with-box-129f135c64-360w.webp",
+              "width": 360,
+              "height": 303
+            },
+            {
+              "src": "/catalogue/satoru-gojo-figure-with-box-129f135c64-760w.webp",
+              "width": 760,
+              "height": 639
+            },
+            {
+              "src": "/catalogue/satoru-gojo-figure-with-box-129f135c64-1221w.webp",
+              "width": 1221,
+              "height": 1026
+            }
+          ],
+          "alt": "Satoru Gojo · figure with box — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 1.190058
+    },
+    {
+      "id": "sanji",
+      "slug": "sanji",
+      "name": "Sanji · black suit flame pose",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 42,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.05 (2).jpeg",
+          "src": "/catalogue/sanji-e07f4f8fd7-498w.webp",
+          "thumbnail": "/catalogue/sanji-e07f4f8fd7-181w.webp",
+          "card": "/catalogue/sanji-e07f4f8fd7-382w.webp",
+          "detail": "/catalogue/sanji-e07f4f8fd7-498w.webp",
+          "width": 498,
+          "height": 991,
+          "aspectRatio": 0.502523,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/sanji-e07f4f8fd7-181w.webp",
+              "width": 181,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/sanji-e07f4f8fd7-382w.webp",
+              "width": 382,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/sanji-e07f4f8fd7-498w.webp",
+              "width": 498,
+              "height": 991
+            }
+          ],
+          "alt": "Sanji · black suit flame pose — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.502523,
+      "heroId": "sanji"
+    },
+    {
+      "id": "luffy-and-shanks-shared-base-scene",
+      "slug": "luffy-and-shanks-shared-base-scene",
+      "name": "Luffy and Shanks · shared-base scene",
+      "franchise": "One Piece",
+      "category": "Figure Sets",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 43,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.05.jpeg",
+          "src": "/catalogue/luffy-and-shanks-shared-base-scene-c2b10ed21f-697w.webp",
+          "thumbnail": "/catalogue/luffy-and-shanks-shared-base-scene-c2b10ed21f-302w.webp",
+          "card": "/catalogue/luffy-and-shanks-shared-base-scene-c2b10ed21f-637w.webp",
+          "detail": "/catalogue/luffy-and-shanks-shared-base-scene-c2b10ed21f-697w.webp",
+          "width": 697,
+          "height": 832,
+          "aspectRatio": 0.83774,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/luffy-and-shanks-shared-base-scene-c2b10ed21f-302w.webp",
+              "width": 302,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/luffy-and-shanks-shared-base-scene-c2b10ed21f-637w.webp",
+              "width": 637,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/luffy-and-shanks-shared-base-scene-c2b10ed21f-697w.webp",
+              "width": 697,
+              "height": 832
+            }
+          ],
+          "alt": "Luffy and Shanks · shared-base scene — supplied figure sets photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.83774
+    },
+    {
+      "id": "cloaked-dual-blade-figure",
+      "slug": "cloaked-dual-blade-figure",
+      "name": "Cloaked dual-blade figure",
+      "franchise": "Solo Leveling",
+      "category": "Action Figures",
+      "identityStatus": "uncertain",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 44,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.06 (1).jpeg",
+          "src": "/catalogue/cloaked-dual-blade-figure-3bd12262c7-672w.webp",
+          "thumbnail": "/catalogue/cloaked-dual-blade-figure-3bd12262c7-243w.webp",
+          "card": "/catalogue/cloaked-dual-blade-figure-3bd12262c7-513w.webp",
+          "detail": "/catalogue/cloaked-dual-blade-figure-3bd12262c7-672w.webp",
+          "width": 672,
+          "height": 995,
+          "aspectRatio": 0.675377,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/cloaked-dual-blade-figure-3bd12262c7-243w.webp",
+              "width": 243,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/cloaked-dual-blade-figure-3bd12262c7-513w.webp",
+              "width": 513,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/cloaked-dual-blade-figure-3bd12262c7-672w.webp",
+              "width": 672,
+              "height": 995
+            }
+          ],
+          "alt": "Cloaked dual-blade figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.675377
+    },
+    {
+      "id": "sanji-white-suit-flame-pose",
+      "slug": "sanji-white-suit-flame-pose",
+      "name": "Sanji · white suit flame pose",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 46,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.06.jpeg",
+          "src": "/catalogue/sanji-white-suit-flame-pose-ac1c35a4de-438w.webp",
+          "thumbnail": "/catalogue/sanji-white-suit-flame-pose-ac1c35a4de-150w.webp",
+          "card": "/catalogue/sanji-white-suit-flame-pose-ac1c35a4de-316w.webp",
+          "detail": "/catalogue/sanji-white-suit-flame-pose-ac1c35a4de-438w.webp",
+          "width": 438,
+          "height": 1053,
+          "aspectRatio": 0.415954,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/sanji-white-suit-flame-pose-ac1c35a4de-150w.webp",
+              "width": 150,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/sanji-white-suit-flame-pose-ac1c35a4de-316w.webp",
+              "width": 316,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/sanji-white-suit-flame-pose-ac1c35a4de-438w.webp",
+              "width": 438,
+              "height": 1053
+            }
+          ],
+          "alt": "Sanji · white suit flame pose — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.415954
+    },
+    {
+      "id": "iron-spider-mechanical-arm-diorama",
+      "slug": "iron-spider-mechanical-arm-diorama",
+      "name": "Iron Spider · mechanical-arm diorama",
+      "franchise": "Marvel",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 48,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.08 (1).jpeg",
+          "src": "/catalogue/iron-spider-mechanical-arm-diorama-a933214afa-604w.webp",
+          "thumbnail": "/catalogue/iron-spider-mechanical-arm-diorama-a933214afa-218w.webp",
+          "card": "/catalogue/iron-spider-mechanical-arm-diorama-a933214afa-461w.webp",
+          "detail": "/catalogue/iron-spider-mechanical-arm-diorama-a933214afa-604w.webp",
+          "width": 604,
+          "height": 996,
+          "aspectRatio": 0.606426,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/iron-spider-mechanical-arm-diorama-a933214afa-218w.webp",
+              "width": 218,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/iron-spider-mechanical-arm-diorama-a933214afa-461w.webp",
+              "width": 461,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/iron-spider-mechanical-arm-diorama-a933214afa-604w.webp",
+              "width": 604,
+              "height": 996
+            }
+          ],
+          "alt": "Iron Spider · mechanical-arm diorama — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.606426
+    },
+    {
+      "id": "marvel-six-figure-collection",
+      "slug": "marvel-six-figure-collection",
+      "name": "Marvel · six-figure collection",
+      "franchise": "Marvel",
+      "category": "Figure Sets",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 49,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.08 (2).jpeg",
+          "src": "/catalogue/marvel-six-figure-collection-b64e6b1df8-894w.webp",
+          "thumbnail": "/catalogue/marvel-six-figure-collection-b64e6b1df8-360w.webp",
+          "card": "/catalogue/marvel-six-figure-collection-b64e6b1df8-760w.webp",
+          "detail": "/catalogue/marvel-six-figure-collection-b64e6b1df8-894w.webp",
+          "width": 894,
+          "height": 636,
+          "aspectRatio": 1.40566,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/marvel-six-figure-collection-b64e6b1df8-360w.webp",
+              "width": 360,
+              "height": 256
+            },
+            {
+              "src": "/catalogue/marvel-six-figure-collection-b64e6b1df8-760w.webp",
+              "width": 760,
+              "height": 541
+            },
+            {
+              "src": "/catalogue/marvel-six-figure-collection-b64e6b1df8-894w.webp",
+              "width": 894,
+              "height": 636
+            }
+          ],
+          "alt": "Marvel · six-figure collection — supplied figure sets photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 1.40566,
+      "description": "Explore this supplied collection photograph. Ask us to confirm individual pieces, included accessories, and current availability; display props and the number of items pictured are not a package or stock promise."
+    },
+    {
+      "id": "deadpool-miniature-trio",
+      "slug": "deadpool-miniature-trio",
+      "name": "Deadpool · miniature trio",
+      "franchise": "Marvel",
+      "category": "Figure Sets",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 50,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.08.jpeg",
+          "src": "/catalogue/deadpool-miniature-trio-3a39fbb8d8-729w.webp",
+          "thumbnail": "/catalogue/deadpool-miniature-trio-3a39fbb8d8-360w.webp",
+          "card": "/catalogue/deadpool-miniature-trio-3a39fbb8d8-729w.webp",
+          "detail": "/catalogue/deadpool-miniature-trio-3a39fbb8d8-729w.webp",
+          "width": 729,
+          "height": 383,
+          "aspectRatio": 1.903394,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/deadpool-miniature-trio-3a39fbb8d8-360w.webp",
+              "width": 360,
+              "height": 189
+            },
+            {
+              "src": "/catalogue/deadpool-miniature-trio-3a39fbb8d8-729w.webp",
+              "width": 729,
+              "height": 383
+            }
+          ],
+          "alt": "Deadpool · miniature trio — supplied figure sets photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 1.903394,
+      "description": "Explore this supplied collection photograph. Ask us to confirm individual pieces, included accessories, and current availability; display props and the number of items pictured are not a package or stock promise."
+    },
+    {
+      "id": "superman-articulated-figure-and-accessories",
+      "slug": "superman-articulated-figure-and-accessories",
+      "name": "Superman · articulated figure and accessories",
+      "franchise": "DC",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 51,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.09 (1).jpeg",
+          "src": "/catalogue/superman-articulated-figure-and-accessories-1c6df1e648-960w.webp",
+          "thumbnail": "/catalogue/superman-articulated-figure-and-accessories-1c6df1e648-270w.webp",
+          "card": "/catalogue/superman-articulated-figure-and-accessories-1c6df1e648-570w.webp",
+          "detail": "/catalogue/superman-articulated-figure-and-accessories-1c6df1e648-960w.webp",
+          "width": 960,
+          "height": 1280,
+          "aspectRatio": 0.75,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/superman-articulated-figure-and-accessories-1c6df1e648-270w.webp",
+              "width": 270,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/superman-articulated-figure-and-accessories-1c6df1e648-570w.webp",
+              "width": 570,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/superman-articulated-figure-and-accessories-1c6df1e648-960w.webp",
+              "width": 960,
+              "height": 1280
+            }
+          ],
+          "alt": "Superman · articulated figure and accessories — supplied action figures photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "avengers-eight-figure-collection",
+      "slug": "avengers-eight-figure-collection",
+      "name": "Avengers · eight-figure collection",
+      "franchise": "Marvel",
+      "category": "Figure Sets",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 52,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.09 (2).jpeg",
+          "src": "/catalogue/avengers-eight-figure-collection-e9a30b4537-1280w.webp",
+          "thumbnail": "/catalogue/avengers-eight-figure-collection-e9a30b4537-360w.webp",
+          "card": "/catalogue/avengers-eight-figure-collection-e9a30b4537-760w.webp",
+          "detail": "/catalogue/avengers-eight-figure-collection-e9a30b4537-1280w.webp",
+          "width": 1280,
+          "height": 835,
+          "aspectRatio": 1.532934,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/avengers-eight-figure-collection-e9a30b4537-360w.webp",
+              "width": 360,
+              "height": 235
+            },
+            {
+              "src": "/catalogue/avengers-eight-figure-collection-e9a30b4537-760w.webp",
+              "width": 760,
+              "height": 496
+            },
+            {
+              "src": "/catalogue/avengers-eight-figure-collection-e9a30b4537-1280w.webp",
+              "width": 1280,
+              "height": 835
+            }
+          ],
+          "alt": "Avengers · eight-figure collection — supplied figure sets photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 1.532934,
+      "description": "Explore this supplied collection photograph. Ask us to confirm individual pieces, included accessories, and current availability; display props and the number of items pictured are not a package or stock promise."
+    },
+    {
+      "id": "batman-articulated-figure-and-accessories",
+      "slug": "batman-articulated-figure-and-accessories",
+      "name": "Batman · articulated figure and accessories",
+      "franchise": "DC",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 53,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.09.jpeg",
+          "src": "/catalogue/batman-articulated-figure-and-accessories-c9aaa4718e-960w.webp",
+          "thumbnail": "/catalogue/batman-articulated-figure-and-accessories-c9aaa4718e-270w.webp",
+          "card": "/catalogue/batman-articulated-figure-and-accessories-c9aaa4718e-570w.webp",
+          "detail": "/catalogue/batman-articulated-figure-and-accessories-c9aaa4718e-960w.webp",
+          "width": 960,
+          "height": 1280,
+          "aspectRatio": 0.75,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/batman-articulated-figure-and-accessories-c9aaa4718e-270w.webp",
+              "width": 270,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/batman-articulated-figure-and-accessories-c9aaa4718e-570w.webp",
+              "width": 570,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/batman-articulated-figure-and-accessories-c9aaa4718e-960w.webp",
+              "width": 960,
+              "height": 1280
+            }
+          ],
+          "alt": "Batman · articulated figure and accessories — supplied action figures photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "hulkbuster-armoured-figure",
+      "slug": "hulkbuster-armoured-figure",
+      "name": "Hulkbuster · armoured figure",
+      "franchise": "Marvel",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 54,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.10 (1).jpeg",
+          "src": "/catalogue/hulkbuster-armoured-figure-c216ee44dd-590w.webp",
+          "thumbnail": "/catalogue/hulkbuster-armoured-figure-c216ee44dd-222w.webp",
+          "card": "/catalogue/hulkbuster-armoured-figure-c216ee44dd-469w.webp",
+          "detail": "/catalogue/hulkbuster-armoured-figure-c216ee44dd-590w.webp",
+          "width": 590,
+          "height": 956,
+          "aspectRatio": 0.617155,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/hulkbuster-armoured-figure-c216ee44dd-222w.webp",
+              "width": 222,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/hulkbuster-armoured-figure-c216ee44dd-469w.webp",
+              "width": 469,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/hulkbuster-armoured-figure-c216ee44dd-590w.webp",
+              "width": 590,
+              "height": 956
+            }
+          ],
+          "alt": "Hulkbuster · armoured figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.617155
+    },
+    {
+      "id": "hulk-and-hulkbuster-paired-figures",
+      "slug": "hulk-and-hulkbuster-paired-figures",
+      "name": "Hulk and Hulkbuster · paired figures",
+      "franchise": "Marvel",
+      "category": "Figure Sets",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 55,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.10.jpeg",
+          "src": "/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-831w.webp",
+          "thumbnail": "/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-240w.webp",
+          "card": "/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-506w.webp",
+          "detail": "/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-831w.webp",
+          "width": 831,
+          "height": 1248,
+          "aspectRatio": 0.665865,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-240w.webp",
+              "width": 240,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-506w.webp",
+              "width": 506,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-831w.webp",
+              "width": 831,
+              "height": 1248
+            }
+          ],
+          "alt": "Hulk and Hulkbuster · paired figures — supplied figure sets photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.665865,
+      "description": "Explore this supplied collection photograph. Ask us to confirm individual pieces, included accessories, and current availability; display props and the number of items pictured are not a package or stock promise."
+    },
+    {
+      "id": "beerus-rocky-base-figure",
+      "slug": "beerus-rocky-base-figure",
+      "name": "Beerus · rocky-base figure",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 56,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.11 (1).jpeg",
+          "src": "/catalogue/beerus-rocky-base-figure-ae50fd79ff-434w.webp",
+          "thumbnail": "/catalogue/beerus-rocky-base-figure-ae50fd79ff-164w.webp",
+          "card": "/catalogue/beerus-rocky-base-figure-ae50fd79ff-347w.webp",
+          "detail": "/catalogue/beerus-rocky-base-figure-ae50fd79ff-434w.webp",
+          "width": 434,
+          "height": 950,
+          "aspectRatio": 0.456842,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/beerus-rocky-base-figure-ae50fd79ff-164w.webp",
+              "width": 164,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/beerus-rocky-base-figure-ae50fd79ff-347w.webp",
+              "width": 347,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/beerus-rocky-base-figure-ae50fd79ff-434w.webp",
+              "width": 434,
+              "height": 950
+            }
+          ],
+          "alt": "Beerus · rocky-base figure — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.456842
+    },
+    {
+      "id": "sasuke-uchiha-fighting-stance",
+      "slug": "sasuke-uchiha-fighting-stance",
+      "name": "Sasuke Uchiha · fighting stance",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout",
+      "manualRetouchRecommended": false,
+      "images": [
+        {
+          "sourceIndex": 57,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.11 (2).jpeg",
+          "src": "/catalogue/sasuke-uchiha-fighting-stance-588311f83b-691w.webp",
+          "thumbnail": "/catalogue/sasuke-uchiha-fighting-stance-588311f83b-237w.webp",
+          "card": "/catalogue/sasuke-uchiha-fighting-stance-588311f83b-501w.webp",
+          "detail": "/catalogue/sasuke-uchiha-fighting-stance-588311f83b-691w.webp",
+          "width": 691,
+          "height": 1048,
+          "aspectRatio": 0.659351,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/sasuke-uchiha-fighting-stance-588311f83b-237w.webp",
+              "width": 237,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/sasuke-uchiha-fighting-stance-588311f83b-501w.webp",
+              "width": 501,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/sasuke-uchiha-fighting-stance-588311f83b-691w.webp",
+              "width": 691,
+              "height": 1048
+            }
+          ],
+          "alt": "Sasuke Uchiha · fighting stance — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout",
+          "manualRetouchRecommended": false
+        }
+      ],
+      "aspectRatio": 0.659351
+    },
+    {
+      "id": "harry-potter-miniature-figure-collection",
+      "slug": "harry-potter-miniature-figure-collection",
+      "name": "Harry Potter · miniature figure collection",
+      "franchise": "Harry Potter",
+      "category": "Figure Sets",
+      "identityStatus": "confident",
+      "qualityStatus": "source-limited / photo retained",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 58,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.11.jpeg",
+          "src": "/catalogue/harry-potter-miniature-figure-collection-dbda6143fa-1113w.webp",
+          "thumbnail": "/catalogue/harry-potter-miniature-figure-collection-dbda6143fa-360w.webp",
+          "card": "/catalogue/harry-potter-miniature-figure-collection-dbda6143fa-760w.webp",
+          "detail": "/catalogue/harry-potter-miniature-figure-collection-dbda6143fa-1113w.webp",
+          "width": 1113,
+          "height": 835,
+          "aspectRatio": 1.332934,
+          "isolation": "photo-retained",
+          "variants": [
+            {
+              "src": "/catalogue/harry-potter-miniature-figure-collection-dbda6143fa-360w.webp",
+              "width": 360,
+              "height": 270
+            },
+            {
+              "src": "/catalogue/harry-potter-miniature-figure-collection-dbda6143fa-760w.webp",
+              "width": 760,
+              "height": 570
+            },
+            {
+              "src": "/catalogue/harry-potter-miniature-figure-collection-dbda6143fa-1113w.webp",
+              "width": 1113,
+              "height": 835
+            }
+          ],
+          "alt": "Harry Potter · miniature figure collection — supplied figure sets photograph",
+          "qualityStatus": "source-limited / photo retained",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 1.332934,
+      "description": "Explore this supplied collection photograph. Ask us to confirm individual pieces, included accessories, and current availability; display props and the number of items pictured are not a package or stock promise."
+    },
+    {
+      "id": "itachi-uchiha",
+      "slug": "itachi-uchiha",
+      "name": "Itachi Uchiha · crow diorama",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "identityStatus": "confident",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "manualRetouchRecommended": true,
+      "images": [
+        {
+          "sourceIndex": 64,
+          "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.14.jpeg",
+          "src": "/catalogue/itachi-uchiha-84a298631c-638w.webp",
+          "thumbnail": "/catalogue/itachi-uchiha-84a298631c-215w.webp",
+          "card": "/catalogue/itachi-uchiha-84a298631c-453w.webp",
+          "detail": "/catalogue/itachi-uchiha-84a298631c-638w.webp",
+          "width": 638,
+          "height": 1070,
+          "aspectRatio": 0.596262,
+          "isolation": "clean",
+          "variants": [
+            {
+              "src": "/catalogue/itachi-uchiha-84a298631c-215w.webp",
+              "width": 215,
+              "height": 360
+            },
+            {
+              "src": "/catalogue/itachi-uchiha-84a298631c-453w.webp",
+              "width": 453,
+              "height": 760
+            },
+            {
+              "src": "/catalogue/itachi-uchiha-84a298631c-638w.webp",
+              "width": 638,
+              "height": 1070
+            }
+          ],
+          "alt": "Itachi Uchiha · crow diorama — supplied action figures photograph",
+          "qualityStatus": "reviewed cutout / source-limited detail",
+          "manualRetouchRecommended": true
+        }
+      ],
+      "aspectRatio": 0.596262,
+      "heroId": "itachi-uchiha"
+    }
+  ],
+  "sources": [
+    {
+      "sourceIndex": 1,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.08.59.jpeg",
+      "sha256": "78f2f5e65e77927abf262a8d9329b29ef9ceee53b82ed741e8d76166c8f14a64",
+      "websiteProductId": "nezuko-kamado",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Nezuko Kamado · dynamic pose",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "nezuko-kamado",
+      "aspectRatio": 0.680992,
+      "displayImage": "/catalogue/nezuko-kamado-70783fcc25-412w.webp",
+      "optimizedImage": "/catalogue/nezuko-kamado-70783fcc25-412w.webp",
+      "thumbnail": "/catalogue/nezuko-kamado-70783fcc25-245w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 2,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.00.jpeg",
+      "sha256": "4140866dc32d3e3c180bdab9a2e99326fe7fa754d3f1814a8dde849ce3b830ae",
+      "websiteProductId": "monkey-d-luffy",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Monkey D. Luffy · seated cross-legged",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "slug": "monkey-d-luffy",
+      "aspectRatio": 0.908832,
+      "displayImage": "/catalogue/monkey-d-luffy-4e4d528608-638w.webp",
+      "optimizedImage": "/catalogue/monkey-d-luffy-4e4d528608-638w.webp",
+      "thumbnail": "/catalogue/monkey-d-luffy-4e4d528608-327w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 3,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.01.jpeg",
+      "sha256": "be4a4ba1f6218fef798a38b925655ebbd847651c83cc4ab692bababcc6814227",
+      "websiteProductId": "vegeta-blue-haired-energy-pose",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Vegeta · blue-haired energy pose",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "slug": "vegeta-blue-haired-energy-pose",
+      "aspectRatio": 0.564127,
+      "displayImage": "/catalogue/vegeta-blue-haired-energy-pose-f52d68d103-429w.webp",
+      "optimizedImage": "/catalogue/vegeta-blue-haired-energy-pose-f52d68d103-585w.webp",
+      "thumbnail": "/catalogue/vegeta-blue-haired-energy-pose-f52d68d103-203w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 4,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.02 (1).jpeg",
+      "sha256": "ca9eeac2c63bf9cfe201ed3659c4458563b35da30b5b5a026446f1ebf0da82f2",
+      "websiteProductId": "goku-black-haired-energy-pose",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Goku · black-haired energy pose",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "slug": "goku-black-haired-energy-pose",
+      "aspectRatio": 0.505345,
+      "displayImage": "/catalogue/goku-black-haired-energy-pose-17bb2f35cb-384w.webp",
+      "optimizedImage": "/catalogue/goku-black-haired-energy-pose-17bb2f35cb-520w.webp",
+      "thumbnail": "/catalogue/goku-black-haired-energy-pose-17bb2f35cb-182w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 5,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.02.jpeg",
+      "sha256": "58d22f1e1dd0c6780e2da75001b1f821eeb8fc6bc23b6c04330f6c75b6c379f5",
+      "websiteProductId": "goku-ultra-instinct",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Goku · Ultra Instinct",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "slug": "goku-ultra-instinct",
+      "aspectRatio": 0.505707,
+      "displayImage": "/catalogue/goku-ultra-instinct-ea5dea4c84-384w.webp",
+      "optimizedImage": "/catalogue/goku-ultra-instinct-ea5dea4c84-576w.webp",
+      "thumbnail": "/catalogue/goku-ultra-instinct-ea5dea4c84-182w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 6,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.03 (1).jpeg",
+      "sha256": "b5609dcfb5f1822bf697bebc8680097f148641a373e7abca6367576da39dcff7",
+      "websiteProductId": "monkey-d-luffy-white-shirt-seated",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Monkey D. Luffy · white shirt seated",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "slug": "monkey-d-luffy-white-shirt-seated",
+      "aspectRatio": 0.568915,
+      "displayImage": "/catalogue/monkey-d-luffy-white-shirt-seated-1ad22b397c-388w.webp",
+      "optimizedImage": "/catalogue/monkey-d-luffy-white-shirt-seated-1ad22b397c-388w.webp",
+      "thumbnail": "/catalogue/monkey-d-luffy-white-shirt-seated-1ad22b397c-205w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 7,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.03 (2).jpeg",
+      "sha256": "1ca311b0b9b8b5dc8b8902064e21101e75c6a9572e47a2bf4ffa4fd41e179357",
+      "websiteProductId": "monkey-d-luffy-red-shirt-seated",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Monkey D. Luffy · red shirt seated",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "slug": "monkey-d-luffy-red-shirt-seated",
+      "aspectRatio": 0.808197,
+      "displayImage": "/catalogue/monkey-d-luffy-red-shirt-seated-27230d5a85-493w.webp",
+      "optimizedImage": "/catalogue/monkey-d-luffy-red-shirt-seated-27230d5a85-493w.webp",
+      "thumbnail": "/catalogue/monkey-d-luffy-red-shirt-seated-27230d5a85-291w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 8,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.03.jpeg",
+      "sha256": "844669fb1a9ca89414dad24ec612fa6f2ab38f840bd83e69d4461084c3c61d8a",
+      "websiteProductId": "monkey-d-luffy-blue-shirt-seated",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Monkey D. Luffy · blue shirt seated",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "slug": "monkey-d-luffy-blue-shirt-seated",
+      "aspectRatio": 0.670279,
+      "displayImage": "/catalogue/monkey-d-luffy-blue-shirt-seated-a0d251e801-433w.webp",
+      "optimizedImage": "/catalogue/monkey-d-luffy-blue-shirt-seated-a0d251e801-433w.webp",
+      "thumbnail": "/catalogue/monkey-d-luffy-blue-shirt-seated-a0d251e801-241w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 9,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.04 (1).jpeg",
+      "sha256": "8533c063ba5ab01fc8d4f291b5982bbd9f1fd6db4e97fb9cf5062f36f3a1f0cb",
+      "websiteProductId": "goku-standing-black-haired-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Goku · standing black-haired figure",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "slug": "goku-standing-black-haired-figure",
+      "aspectRatio": 0.404473,
+      "displayImage": "/catalogue/goku-standing-black-haired-figure-3ce230a619-307w.webp",
+      "optimizedImage": "/catalogue/goku-standing-black-haired-figure-3ce230a619-434w.webp",
+      "thumbnail": "/catalogue/goku-standing-black-haired-figure-3ce230a619-146w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 10,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.04 (2).jpeg",
+      "sha256": "10e06c7d23f44191f8260306d223e76fea1dc64d13520f30c3869a72497dc31f",
+      "websiteProductId": "kakashi-hatake",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Kakashi Hatake · lightning pose",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "slug": "kakashi-hatake",
+      "aspectRatio": 0.698864,
+      "displayImage": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+      "optimizedImage": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+      "thumbnail": "/catalogue/kakashi-hatake-10fdb2d04b-252w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 11,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.04.jpeg",
+      "sha256": "e4aa44983b82a666742b2eddbe935e9ad4585327edc8340f988bad6976b974cc",
+      "websiteProductId": "boa-hancock-seated-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Boa Hancock · seated figure",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "slug": "boa-hancock-seated-figure",
+      "aspectRatio": 0.602139,
+      "displayImage": "/catalogue/boa-hancock-seated-figure-ea8feffcb8-458w.webp",
+      "optimizedImage": "/catalogue/boa-hancock-seated-figure-ea8feffcb8-563w.webp",
+      "thumbnail": "/catalogue/boa-hancock-seated-figure-ea8feffcb8-217w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 12,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.05 (1).jpeg",
+      "sha256": "4e83d0bd2f5ddb371a65a4ff8b2107f28354a1c864b45bb09c31eda000b3391e",
+      "websiteProductId": "dragon-ball-miniature-figure-collection",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Dragon Ball miniature figure collection",
+      "franchise": "Dragon Ball",
+      "category": "Figure Sets",
+      "slug": "dragon-ball-miniature-figure-collection",
+      "aspectRatio": 1.0,
+      "displayImage": "/catalogue/dragon-ball-miniature-figure-collection-01978612fc-760w.webp",
+      "optimizedImage": "/catalogue/dragon-ball-miniature-figure-collection-01978612fc-800w.webp",
+      "thumbnail": "/catalogue/dragon-ball-miniature-figure-collection-01978612fc-360w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 13,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.05.jpeg",
+      "sha256": "549d464e5111d3d903f765da57e9ff2983bfcd47343fc1b560c0c97c1ce21d10",
+      "websiteProductId": "naruto-uzumaki",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Naruto Uzumaki · Rasengan pose",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "slug": "naruto-uzumaki",
+      "aspectRatio": 0.688857,
+      "displayImage": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+      "optimizedImage": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+      "thumbnail": "/catalogue/naruto-uzumaki-8f44533ec4-248w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 14,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.06 (1).jpeg",
+      "sha256": "24c7e297f26cd9e31a1c7b2cd72c96d1d96b6e541b503d893ed1453baae5228c",
+      "websiteProductId": "akaza-standing-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Akaza · standing figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "akaza-standing-figure",
+      "aspectRatio": 0.446875,
+      "displayImage": "/catalogue/akaza-standing-figure-470fb6c802-340w.webp",
+      "optimizedImage": "/catalogue/akaza-standing-figure-470fb6c802-429w.webp",
+      "thumbnail": "/catalogue/akaza-standing-figure-470fb6c802-161w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 15,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.06 (2).jpeg",
+      "sha256": "f49a60dd289e4c372f902eb6831391b73a29eaa8663573db8e9155f27e0bcd59",
+      "websiteProductId": "nezuko-kamado-standing-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Nezuko Kamado · standing figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "nezuko-kamado-standing-figure",
+      "aspectRatio": 0.516736,
+      "displayImage": "/catalogue/nezuko-kamado-standing-figure-0b37b4e851-393w.webp",
+      "optimizedImage": "/catalogue/nezuko-kamado-standing-figure-0b37b4e851-494w.webp",
+      "thumbnail": "/catalogue/nezuko-kamado-standing-figure-0b37b4e851-186w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 16,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.06.jpeg",
+      "sha256": "d6c20caa62cda24c7a354dbadf1caa2a221a4e6238db1b81a3e999c5eb22cd13",
+      "websiteProductId": "akaza-fighting-stance",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Akaza · fighting stance",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "akaza-fighting-stance",
+      "aspectRatio": 0.849946,
+      "displayImage": "/catalogue/akaza-fighting-stance-917de3e690-646w.webp",
+      "optimizedImage": "/catalogue/akaza-fighting-stance-917de3e690-793w.webp",
+      "thumbnail": "/catalogue/akaza-fighting-stance-917de3e690-306w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 17,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.07 (1).jpeg",
+      "sha256": "73e647557bed68f07ad02cb276e1af8d53071209d3bf889e4a97f34054f3f669",
+      "websiteProductId": "zenitsu-agatsuma-standing-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Zenitsu Agatsuma · standing figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "zenitsu-agatsuma-standing-figure",
+      "aspectRatio": 0.455782,
+      "displayImage": "/catalogue/zenitsu-agatsuma-standing-figure-e0c87d3924-346w.webp",
+      "optimizedImage": "/catalogue/zenitsu-agatsuma-standing-figure-e0c87d3924-402w.webp",
+      "thumbnail": "/catalogue/zenitsu-agatsuma-standing-figure-e0c87d3924-164w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 18,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.07.jpeg",
+      "sha256": "da44d3e43fe9874e6eda0741df8f2becefee220aaea6e2243bcde1972b91e38e",
+      "websiteProductId": "kyojuro-rengoku",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Kyojuro Rengoku · standing figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "kyojuro-rengoku",
+      "aspectRatio": 0.554572,
+      "displayImage": "/catalogue/kyojuro-rengoku-17d7aa486c-421w.webp",
+      "optimizedImage": "/catalogue/kyojuro-rengoku-17d7aa486c-564w.webp",
+      "thumbnail": "/catalogue/kyojuro-rengoku-17d7aa486c-200w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 19,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.08 (1).jpeg",
+      "sha256": "eaab5b48f9d1e6a458f3cbf9e019caa462be469485ac7ff49094d4502458619c",
+      "websiteProductId": "lionel-messi-argentina-kit",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Lionel Messi · Argentina kit",
+      "franchise": "Football",
+      "category": "Action Figures",
+      "slug": "lionel-messi-argentina-kit",
+      "aspectRatio": 0.450758,
+      "displayImage": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-343w.webp",
+      "optimizedImage": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-476w.webp",
+      "thumbnail": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-162w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 20,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.08.jpeg",
+      "sha256": "acb8b6187b2adb88491f577de1d1b861d24c7193e58f81c9355206976c62fbb0",
+      "websiteProductId": "tanjiro-kamado-sword-on-shoulder-pose",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Tanjiro Kamado · sword-on-shoulder pose",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "tanjiro-kamado-sword-on-shoulder-pose",
+      "aspectRatio": 0.60023,
+      "displayImage": "/catalogue/tanjiro-kamado-sword-on-shoulder-pose-ef64e660d8-456w.webp",
+      "optimizedImage": "/catalogue/tanjiro-kamado-sword-on-shoulder-pose-ef64e660d8-521w.webp",
+      "thumbnail": "/catalogue/tanjiro-kamado-sword-on-shoulder-pose-ef64e660d8-216w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 21,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.09 (1).jpeg",
+      "sha256": "b8edeb69fcce701a361a2af66c5ebb3672d865370cb8712b422004c17bb65d1c",
+      "websiteProductId": "cristiano-ronaldo-yellow-kit",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Cristiano Ronaldo · yellow kit",
+      "franchise": "Football",
+      "category": "Action Figures",
+      "slug": "cristiano-ronaldo-yellow-kit",
+      "aspectRatio": 0.432024,
+      "displayImage": "/catalogue/cristiano-ronaldo-yellow-kit-b4eebd8d64-328w.webp",
+      "optimizedImage": "/catalogue/cristiano-ronaldo-yellow-kit-b4eebd8d64-429w.webp",
+      "thumbnail": "/catalogue/cristiano-ronaldo-yellow-kit-b4eebd8d64-156w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 22,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.09.jpeg",
+      "sha256": "bcbea99bd5c21ac9bb5d86fd0d94be5741be4ca6011fd60d3abf12f6df88f99f",
+      "websiteProductId": "lionel-messi-pink-kit",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Lionel Messi · pink kit",
+      "franchise": "Football",
+      "category": "Action Figures",
+      "slug": "lionel-messi-pink-kit",
+      "aspectRatio": 0.425176,
+      "displayImage": "/catalogue/lionel-messi-pink-kit-22dddb01de-323w.webp",
+      "optimizedImage": "/catalogue/lionel-messi-pink-kit-22dddb01de-483w.webp",
+      "thumbnail": "/catalogue/lionel-messi-pink-kit-22dddb01de-153w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 23,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.10 (1).jpeg",
+      "sha256": "07307ccebcf802433ac3a85f274e73f33cb0515e6e490921707dba4ae5275b62",
+      "websiteProductId": "wolverine-articulated-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Wolverine · articulated figure",
+      "franchise": "Marvel",
+      "category": "Action Figures",
+      "slug": "wolverine-articulated-figure",
+      "aspectRatio": 0.517123,
+      "displayImage": "/catalogue/wolverine-articulated-figure-3a95e06278-393w.webp",
+      "optimizedImage": "/catalogue/wolverine-articulated-figure-3a95e06278-453w.webp",
+      "thumbnail": "/catalogue/wolverine-articulated-figure-3a95e06278-186w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 24,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.10.jpeg",
+      "sha256": "030dc6a1c9ab8084a635ac8ddf49c3ecd149aae9c0b6fa314e23148353011188",
+      "websiteProductId": "cristiano-ronaldo-portugal-kit",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Cristiano Ronaldo · Portugal kit",
+      "franchise": "Football",
+      "category": "Action Figures",
+      "slug": "cristiano-ronaldo-portugal-kit",
+      "aspectRatio": 0.430627,
+      "displayImage": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-327w.webp",
+      "optimizedImage": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-419w.webp",
+      "thumbnail": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-155w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 25,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.11 (1).jpeg",
+      "sha256": "cfc5a2bc119c8f8d7d267fdd34c3adc959cb31a08ce398b578656698240684ca",
+      "websiteProductId": "zenitsu-agatsuma-lightning-pose-with-box",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Zenitsu Agatsuma · lightning pose with box",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "zenitsu-agatsuma-lightning-pose-with-box",
+      "aspectRatio": 1.424165,
+      "displayImage": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-554w.webp",
+      "optimizedImage": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-554w.webp",
+      "thumbnail": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-360w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 26,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.11 (2).jpeg",
+      "sha256": "526c580e8e14a4898a3af7550e493c04bae114f952a1a2b1ef38e0747990ae59",
+      "websiteProductId": "gogeta-red-fur-fusion-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Gogeta · red-fur fusion figure",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "slug": "gogeta-red-fur-fusion-figure",
+      "aspectRatio": 0.576848,
+      "displayImage": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-438w.webp",
+      "optimizedImage": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-593w.webp",
+      "thumbnail": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-208w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 27,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.11.jpeg",
+      "sha256": "59288c4957d7a43733498da696d1e0597bd9ca7081465dc5be0456e17371a320",
+      "websiteProductId": "deadpool-articulated-sword-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Deadpool · articulated sword figure",
+      "franchise": "Marvel",
+      "category": "Action Figures",
+      "slug": "deadpool-articulated-sword-figure",
+      "aspectRatio": 0.562753,
+      "displayImage": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-428w.webp",
+      "optimizedImage": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-556w.webp",
+      "thumbnail": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-203w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 28,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.12 (1).jpeg",
+      "sha256": "296ca4564b2b79b747ade1fc9c0b04b5a7fc8584c2d152b6dd2cf11c689050b5",
+      "websiteProductId": "shin-chan-six-figure-collection",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Shin-chan · six-figure collection",
+      "franchise": "Shin-chan",
+      "category": "Figure Sets",
+      "slug": "shin-chan-six-figure-collection",
+      "aspectRatio": 3.631757,
+      "displayImage": "/catalogue/shin-chan-six-figure-collection-b104d86062-760w.webp",
+      "optimizedImage": "/catalogue/shin-chan-six-figure-collection-b104d86062-1075w.webp",
+      "thumbnail": "/catalogue/shin-chan-six-figure-collection-b104d86062-360w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 29,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.12 (2).jpeg",
+      "sha256": "bddf7acf3ec289d7c0230681db60d3abfad2620604a2866cb3dcf69d8731a328",
+      "websiteProductId": "itachi-uchiha-standing-cloak-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Itachi Uchiha · standing cloak figure",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "slug": "itachi-uchiha-standing-cloak-figure",
+      "aspectRatio": 0.489858,
+      "displayImage": "/catalogue/itachi-uchiha-standing-cloak-figure-d38e5d7ffd-372w.webp",
+      "optimizedImage": "/catalogue/itachi-uchiha-standing-cloak-figure-d38e5d7ffd-483w.webp",
+      "thumbnail": "/catalogue/itachi-uchiha-standing-cloak-figure-d38e5d7ffd-176w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 30,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.12.jpeg",
+      "sha256": "14bd187b331ae75ede978024e757e9d76355a5a1f1544303b5726bb3177a1937",
+      "websiteProductId": "tanjiro-kamado",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Tanjiro Kamado · water-dragon diorama",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "tanjiro-kamado",
+      "aspectRatio": 1.031906,
+      "displayImage": "/catalogue/tanjiro-kamado-873bb3ecba-760w.webp",
+      "optimizedImage": "/catalogue/tanjiro-kamado-873bb3ecba-1229w.webp",
+      "thumbnail": "/catalogue/tanjiro-kamado-873bb3ecba-360w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 31,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.09.13.jpeg",
+      "sha256": "61c26a93015de381e4f2984e36419405ab9755e98f91b5c976f9752c75db038f",
+      "websiteProductId": "goku-super-saiyan-standing-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Goku · Super Saiyan standing figure",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "slug": "goku-super-saiyan-standing-figure",
+      "aspectRatio": 0.438159,
+      "displayImage": "/catalogue/goku-super-saiyan-standing-figure-ad0223fade-333w.webp",
+      "optimizedImage": "/catalogue/goku-super-saiyan-standing-figure-ad0223fade-457w.webp",
+      "thumbnail": "/catalogue/goku-super-saiyan-standing-figure-ad0223fade-158w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 32,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.00.jpeg",
+      "sha256": "9d585c889a41a36daf9570e0836610fcc88a5e104943cbb476e5a699c2b8f482",
+      "websiteProductId": "toji-fushiguro-blade-pose",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Toji Fushiguro · blade pose",
+      "franchise": "Jujutsu Kaisen",
+      "category": "Action Figures",
+      "slug": "toji-fushiguro-blade-pose",
+      "aspectRatio": 0.718714,
+      "displayImage": "/catalogue/toji-fushiguro-blade-pose-715d1c96e7-546w.webp",
+      "optimizedImage": "/catalogue/toji-fushiguro-blade-pose-715d1c96e7-626w.webp",
+      "thumbnail": "/catalogue/toji-fushiguro-blade-pose-715d1c96e7-259w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 33,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.01.jpeg",
+      "sha256": "4ba81915b2518936f371d7d5b91cee9dd64303f7b35f65e6390d97ba3b19e17a",
+      "websiteProductId": "inosuke-hashibira-raised-blade-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Inosuke Hashibira · raised-blade figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "inosuke-hashibira-raised-blade-figure",
+      "aspectRatio": 0.654378,
+      "displayImage": "/catalogue/inosuke-hashibira-raised-blade-figure-6b1001d5e0-497w.webp",
+      "optimizedImage": "/catalogue/inosuke-hashibira-raised-blade-figure-6b1001d5e0-710w.webp",
+      "thumbnail": "/catalogue/inosuke-hashibira-raised-blade-figure-6b1001d5e0-236w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 34,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.02 (1).jpeg",
+      "sha256": "47dfd886e73d8fbe1fea6905434d90bd3cfb9f2af1cd053715ead64d2b246615",
+      "websiteProductId": "gyutaro-green-haired-sickle-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Gyutaro · green-haired sickle figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "gyutaro-green-haired-sickle-figure",
+      "aspectRatio": 0.545169,
+      "displayImage": "/catalogue/gyutaro-green-haired-sickle-figure-c0f8390279-414w.webp",
+      "optimizedImage": "/catalogue/gyutaro-green-haired-sickle-figure-c0f8390279-694w.webp",
+      "thumbnail": "/catalogue/gyutaro-green-haired-sickle-figure-c0f8390279-196w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 35,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.02.jpeg",
+      "sha256": "1fe5c3018e9d9ba110a308cdadb5ef87cf5784638cf28d2653f5b1dd725cdba0",
+      "websiteProductId": "tengen-uzui-chained-blade-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Tengen Uzui · chained-blade figure",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "tengen-uzui-chained-blade-figure",
+      "aspectRatio": 0.50815,
+      "displayImage": "/catalogue/tengen-uzui-chained-blade-figure-76d11fd7b9-386w.webp",
+      "optimizedImage": "/catalogue/tengen-uzui-chained-blade-figure-76d11fd7b9-530w.webp",
+      "thumbnail": "/catalogue/tengen-uzui-chained-blade-figure-76d11fd7b9-183w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 36,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.03 (1).jpeg",
+      "sha256": "b75b2ba2b078ba69f1e65b381e21922c4c9d00a72a3826c3d089acb9438081a1",
+      "websiteProductId": "striped-demon-warrior-raised-hand",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Striped demon warrior · raised hand",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "striped-demon-warrior-raised-hand",
+      "aspectRatio": 0.615085,
+      "displayImage": "/catalogue/striped-demon-warrior-raised-hand-05d9eeb43d-467w.webp",
+      "optimizedImage": "/catalogue/striped-demon-warrior-raised-hand-05d9eeb43d-473w.webp",
+      "thumbnail": "/catalogue/striped-demon-warrior-raised-hand-05d9eeb43d-221w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "uncertain"
+    },
+    {
+      "sourceIndex": 37,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.03 (2).jpeg",
+      "sha256": "07307ccebcf802433ac3a85f274e73f33cb0515e6e490921707dba4ae5275b62",
+      "websiteProductId": "wolverine-articulated-figure",
+      "duplicateOf": 23,
+      "status": "duplicate",
+      "name": "Wolverine · articulated figure",
+      "franchise": "Marvel",
+      "category": "Action Figures",
+      "slug": "wolverine-articulated-figure",
+      "aspectRatio": 0.517123,
+      "displayImage": "/catalogue/wolverine-articulated-figure-3a95e06278-393w.webp",
+      "optimizedImage": "/catalogue/wolverine-articulated-figure-3a95e06278-453w.webp",
+      "thumbnail": "/catalogue/wolverine-articulated-figure-3a95e06278-186w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 38,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.03.jpeg",
+      "sha256": "43d0b82c272f6d586202991dbda959ae391c1d94a74db84721370c8ed8367256",
+      "websiteProductId": "long-haired-demon-swordsman-purple-blades",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Long-haired demon swordsman · purple blades",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "long-haired-demon-swordsman-purple-blades",
+      "aspectRatio": 0.452088,
+      "displayImage": "/catalogue/long-haired-demon-swordsman-purple-blades-47a6adf600-344w.webp",
+      "optimizedImage": "/catalogue/long-haired-demon-swordsman-purple-blades-47a6adf600-552w.webp",
+      "thumbnail": "/catalogue/long-haired-demon-swordsman-purple-blades-47a6adf600-163w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "uncertain"
+    },
+    {
+      "sourceIndex": 39,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.04 (1).jpeg",
+      "sha256": "5053b65abdcb6726dc1b6c872c005d607827f017f5e2bcea85aedb687f04f2dd",
+      "websiteProductId": "roronoa-zoro",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Roronoa Zoro · three-sword diorama",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "slug": "roronoa-zoro",
+      "aspectRatio": 1.133571,
+      "displayImage": "/catalogue/roronoa-zoro-0a1678cfaa-760w.webp",
+      "optimizedImage": "/catalogue/roronoa-zoro-0a1678cfaa-1273w.webp",
+      "thumbnail": "/catalogue/roronoa-zoro-0a1678cfaa-360w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 40,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.04.jpeg",
+      "sha256": "59288c4957d7a43733498da696d1e0597bd9ca7081465dc5be0456e17371a320",
+      "websiteProductId": "deadpool-articulated-sword-figure",
+      "duplicateOf": 27,
+      "status": "duplicate",
+      "name": "Deadpool · articulated sword figure",
+      "franchise": "Marvel",
+      "category": "Action Figures",
+      "slug": "deadpool-articulated-sword-figure",
+      "aspectRatio": 0.562753,
+      "displayImage": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-428w.webp",
+      "optimizedImage": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-556w.webp",
+      "thumbnail": "/catalogue/deadpool-articulated-sword-figure-b0296439d3-203w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 41,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.05 (1).jpeg",
+      "sha256": "589e56adbb9133ed1050ce300510f46ffb43a80b14920a4b63aae9321812c208",
+      "websiteProductId": "satoru-gojo-figure-with-box",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Satoru Gojo · figure with box",
+      "franchise": "Jujutsu Kaisen",
+      "category": "Action Figures",
+      "slug": "satoru-gojo-figure-with-box",
+      "aspectRatio": 1.190058,
+      "displayImage": "/catalogue/satoru-gojo-figure-with-box-129f135c64-760w.webp",
+      "optimizedImage": "/catalogue/satoru-gojo-figure-with-box-129f135c64-1221w.webp",
+      "thumbnail": "/catalogue/satoru-gojo-figure-with-box-129f135c64-360w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 42,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.05 (2).jpeg",
+      "sha256": "475a1b8ae4d5ac9ad42164bf3cbb239448dcca40b01ae45eb06badf687e26c41",
+      "websiteProductId": "sanji",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Sanji · black suit flame pose",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "slug": "sanji",
+      "aspectRatio": 0.502523,
+      "displayImage": "/catalogue/sanji-e07f4f8fd7-382w.webp",
+      "optimizedImage": "/catalogue/sanji-e07f4f8fd7-498w.webp",
+      "thumbnail": "/catalogue/sanji-e07f4f8fd7-181w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 43,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.05.jpeg",
+      "sha256": "463d9d07a51edb6461a759f808137b400864a9bbd9561ef9fa0c1d55aff0698d",
+      "websiteProductId": "luffy-and-shanks-shared-base-scene",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Luffy and Shanks · shared-base scene",
+      "franchise": "One Piece",
+      "category": "Figure Sets",
+      "slug": "luffy-and-shanks-shared-base-scene",
+      "aspectRatio": 0.83774,
+      "displayImage": "/catalogue/luffy-and-shanks-shared-base-scene-c2b10ed21f-637w.webp",
+      "optimizedImage": "/catalogue/luffy-and-shanks-shared-base-scene-c2b10ed21f-697w.webp",
+      "thumbnail": "/catalogue/luffy-and-shanks-shared-base-scene-c2b10ed21f-302w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 44,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.06 (1).jpeg",
+      "sha256": "a84dfbc58084fa482b2d9987ad9bdfab08a3f55ca58dac8e6161c28a4129c082",
+      "websiteProductId": "cloaked-dual-blade-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Cloaked dual-blade figure",
+      "franchise": "Solo Leveling",
+      "category": "Action Figures",
+      "slug": "cloaked-dual-blade-figure",
+      "aspectRatio": 0.675377,
+      "displayImage": "/catalogue/cloaked-dual-blade-figure-3bd12262c7-513w.webp",
+      "optimizedImage": "/catalogue/cloaked-dual-blade-figure-3bd12262c7-672w.webp",
+      "thumbnail": "/catalogue/cloaked-dual-blade-figure-3bd12262c7-243w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "uncertain"
+    },
+    {
+      "sourceIndex": 45,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.06 (2).jpeg",
+      "sha256": "10e06c7d23f44191f8260306d223e76fea1dc64d13520f30c3869a72497dc31f",
+      "websiteProductId": "kakashi-hatake",
+      "duplicateOf": 10,
+      "status": "duplicate",
+      "name": "Kakashi Hatake · lightning pose",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "slug": "kakashi-hatake",
+      "aspectRatio": 0.698864,
+      "displayImage": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+      "optimizedImage": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+      "thumbnail": "/catalogue/kakashi-hatake-10fdb2d04b-252w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 46,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.06.jpeg",
+      "sha256": "bc9de972767230b0b317141e6eed0bb13a8d01f3b19b8ae8f3404ddcd68f96e3",
+      "websiteProductId": "sanji-white-suit-flame-pose",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Sanji · white suit flame pose",
+      "franchise": "One Piece",
+      "category": "Action Figures",
+      "slug": "sanji-white-suit-flame-pose",
+      "aspectRatio": 0.415954,
+      "displayImage": "/catalogue/sanji-white-suit-flame-pose-ac1c35a4de-316w.webp",
+      "optimizedImage": "/catalogue/sanji-white-suit-flame-pose-ac1c35a4de-438w.webp",
+      "thumbnail": "/catalogue/sanji-white-suit-flame-pose-ac1c35a4de-150w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 47,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.07.jpeg",
+      "sha256": "526c580e8e14a4898a3af7550e493c04bae114f952a1a2b1ef38e0747990ae59",
+      "websiteProductId": "gogeta-red-fur-fusion-figure",
+      "duplicateOf": 26,
+      "status": "duplicate",
+      "name": "Gogeta · red-fur fusion figure",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "slug": "gogeta-red-fur-fusion-figure",
+      "aspectRatio": 0.576848,
+      "displayImage": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-438w.webp",
+      "optimizedImage": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-593w.webp",
+      "thumbnail": "/catalogue/gogeta-red-fur-fusion-figure-692db7ea50-208w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 48,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.08 (1).jpeg",
+      "sha256": "ebd52403414fa586b81b6cd679fa9001e8b21014ff584f74c8acaa449d698900",
+      "websiteProductId": "iron-spider-mechanical-arm-diorama",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Iron Spider · mechanical-arm diorama",
+      "franchise": "Marvel",
+      "category": "Action Figures",
+      "slug": "iron-spider-mechanical-arm-diorama",
+      "aspectRatio": 0.606426,
+      "displayImage": "/catalogue/iron-spider-mechanical-arm-diorama-a933214afa-461w.webp",
+      "optimizedImage": "/catalogue/iron-spider-mechanical-arm-diorama-a933214afa-604w.webp",
+      "thumbnail": "/catalogue/iron-spider-mechanical-arm-diorama-a933214afa-218w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 49,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.08 (2).jpeg",
+      "sha256": "075749c0c9ac586816cd7d910d7ca47e1eedb7ba7b65674843bd48c311068a46",
+      "websiteProductId": "marvel-six-figure-collection",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Marvel · six-figure collection",
+      "franchise": "Marvel",
+      "category": "Figure Sets",
+      "slug": "marvel-six-figure-collection",
+      "aspectRatio": 1.40566,
+      "displayImage": "/catalogue/marvel-six-figure-collection-b64e6b1df8-760w.webp",
+      "optimizedImage": "/catalogue/marvel-six-figure-collection-b64e6b1df8-894w.webp",
+      "thumbnail": "/catalogue/marvel-six-figure-collection-b64e6b1df8-360w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 50,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.08.jpeg",
+      "sha256": "3a24145b3f179ac3e5f70375a7c100efd6e48f53c65fc0ab53ec94ccc493db0f",
+      "websiteProductId": "deadpool-miniature-trio",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Deadpool · miniature trio",
+      "franchise": "Marvel",
+      "category": "Figure Sets",
+      "slug": "deadpool-miniature-trio",
+      "aspectRatio": 1.903394,
+      "displayImage": "/catalogue/deadpool-miniature-trio-3a39fbb8d8-729w.webp",
+      "optimizedImage": "/catalogue/deadpool-miniature-trio-3a39fbb8d8-729w.webp",
+      "thumbnail": "/catalogue/deadpool-miniature-trio-3a39fbb8d8-360w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 51,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.09 (1).jpeg",
+      "sha256": "d2dce920d7ed90e0cd230c5aadd25f2f9b19e8081dc2361438081a48525ad789",
+      "websiteProductId": "superman-articulated-figure-and-accessories",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Superman · articulated figure and accessories",
+      "franchise": "DC",
+      "category": "Action Figures",
+      "slug": "superman-articulated-figure-and-accessories",
+      "aspectRatio": 0.75,
+      "displayImage": "/catalogue/superman-articulated-figure-and-accessories-1c6df1e648-570w.webp",
+      "optimizedImage": "/catalogue/superman-articulated-figure-and-accessories-1c6df1e648-960w.webp",
+      "thumbnail": "/catalogue/superman-articulated-figure-and-accessories-1c6df1e648-270w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 52,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.09 (2).jpeg",
+      "sha256": "89241ea089c0569f2a73214342293e6c8c3b9526cd75ccb7aae52318ac2ea610",
+      "websiteProductId": "avengers-eight-figure-collection",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Avengers · eight-figure collection",
+      "franchise": "Marvel",
+      "category": "Figure Sets",
+      "slug": "avengers-eight-figure-collection",
+      "aspectRatio": 1.532934,
+      "displayImage": "/catalogue/avengers-eight-figure-collection-e9a30b4537-760w.webp",
+      "optimizedImage": "/catalogue/avengers-eight-figure-collection-e9a30b4537-1280w.webp",
+      "thumbnail": "/catalogue/avengers-eight-figure-collection-e9a30b4537-360w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 53,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.09.jpeg",
+      "sha256": "0087c9a93a9327b60f97eaec63e4d648b2d4b26bbeb458b8f7ef3510f40af39e",
+      "websiteProductId": "batman-articulated-figure-and-accessories",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Batman · articulated figure and accessories",
+      "franchise": "DC",
+      "category": "Action Figures",
+      "slug": "batman-articulated-figure-and-accessories",
+      "aspectRatio": 0.75,
+      "displayImage": "/catalogue/batman-articulated-figure-and-accessories-c9aaa4718e-570w.webp",
+      "optimizedImage": "/catalogue/batman-articulated-figure-and-accessories-c9aaa4718e-960w.webp",
+      "thumbnail": "/catalogue/batman-articulated-figure-and-accessories-c9aaa4718e-270w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 54,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.10 (1).jpeg",
+      "sha256": "a08731099a7f73fc798c111998e615b4d322cca70f8b458b9df9e4e92e851f1d",
+      "websiteProductId": "hulkbuster-armoured-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Hulkbuster · armoured figure",
+      "franchise": "Marvel",
+      "category": "Action Figures",
+      "slug": "hulkbuster-armoured-figure",
+      "aspectRatio": 0.617155,
+      "displayImage": "/catalogue/hulkbuster-armoured-figure-c216ee44dd-469w.webp",
+      "optimizedImage": "/catalogue/hulkbuster-armoured-figure-c216ee44dd-590w.webp",
+      "thumbnail": "/catalogue/hulkbuster-armoured-figure-c216ee44dd-222w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 55,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.10.jpeg",
+      "sha256": "b22e4ec1942787c691ae760f03dc1edceb6168475a2743c515e7c81df51d980e",
+      "websiteProductId": "hulk-and-hulkbuster-paired-figures",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Hulk and Hulkbuster · paired figures",
+      "franchise": "Marvel",
+      "category": "Figure Sets",
+      "slug": "hulk-and-hulkbuster-paired-figures",
+      "aspectRatio": 0.665865,
+      "displayImage": "/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-506w.webp",
+      "optimizedImage": "/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-831w.webp",
+      "thumbnail": "/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-240w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 56,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.11 (1).jpeg",
+      "sha256": "1eb9751834f6544809f58af39c8c1a91ca6c136936bdee80aa51499b40b249cc",
+      "websiteProductId": "beerus-rocky-base-figure",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Beerus · rocky-base figure",
+      "franchise": "Dragon Ball",
+      "category": "Action Figures",
+      "slug": "beerus-rocky-base-figure",
+      "aspectRatio": 0.456842,
+      "displayImage": "/catalogue/beerus-rocky-base-figure-ae50fd79ff-347w.webp",
+      "optimizedImage": "/catalogue/beerus-rocky-base-figure-ae50fd79ff-434w.webp",
+      "thumbnail": "/catalogue/beerus-rocky-base-figure-ae50fd79ff-164w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 57,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.11 (2).jpeg",
+      "sha256": "6e03a3d8b6b932653823128046dc9b565891bb1882bd17e04ae500b7e5d81ab5",
+      "websiteProductId": "sasuke-uchiha-fighting-stance",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Sasuke Uchiha · fighting stance",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "slug": "sasuke-uchiha-fighting-stance",
+      "aspectRatio": 0.659351,
+      "displayImage": "/catalogue/sasuke-uchiha-fighting-stance-588311f83b-501w.webp",
+      "optimizedImage": "/catalogue/sasuke-uchiha-fighting-stance-588311f83b-691w.webp",
+      "thumbnail": "/catalogue/sasuke-uchiha-fighting-stance-588311f83b-237w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 58,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.11.jpeg",
+      "sha256": "1fc3c3f262903bc310dd7f581024a3d0897bae9d618ccffbda8a27f8a1e7064c",
+      "websiteProductId": "harry-potter-miniature-figure-collection",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Harry Potter · miniature figure collection",
+      "franchise": "Harry Potter",
+      "category": "Figure Sets",
+      "slug": "harry-potter-miniature-figure-collection",
+      "aspectRatio": 1.332934,
+      "displayImage": "/catalogue/harry-potter-miniature-figure-collection-dbda6143fa-760w.webp",
+      "optimizedImage": "/catalogue/harry-potter-miniature-figure-collection-dbda6143fa-1113w.webp",
+      "thumbnail": "/catalogue/harry-potter-miniature-figure-collection-dbda6143fa-360w.webp",
+      "qualityStatus": "source-limited / photo retained",
+      "isolation": "photo-retained",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 59,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.12 (1).jpeg",
+      "sha256": "10e06c7d23f44191f8260306d223e76fea1dc64d13520f30c3869a72497dc31f",
+      "websiteProductId": "kakashi-hatake",
+      "duplicateOf": 10,
+      "status": "duplicate",
+      "name": "Kakashi Hatake · lightning pose",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "slug": "kakashi-hatake",
+      "aspectRatio": 0.698864,
+      "displayImage": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+      "optimizedImage": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+      "thumbnail": "/catalogue/kakashi-hatake-10fdb2d04b-252w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 60,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.12 (2).jpeg",
+      "sha256": "549d464e5111d3d903f765da57e9ff2983bfcd47343fc1b560c0c97c1ce21d10",
+      "websiteProductId": "naruto-uzumaki",
+      "duplicateOf": 13,
+      "status": "duplicate",
+      "name": "Naruto Uzumaki · Rasengan pose",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "slug": "naruto-uzumaki",
+      "aspectRatio": 0.688857,
+      "displayImage": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+      "optimizedImage": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+      "thumbnail": "/catalogue/naruto-uzumaki-8f44533ec4-248w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 61,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.12.jpeg",
+      "sha256": "cfc5a2bc119c8f8d7d267fdd34c3adc959cb31a08ce398b578656698240684ca",
+      "websiteProductId": "zenitsu-agatsuma-lightning-pose-with-box",
+      "duplicateOf": 25,
+      "status": "duplicate",
+      "name": "Zenitsu Agatsuma · lightning pose with box",
+      "franchise": "Demon Slayer",
+      "category": "Action Figures",
+      "slug": "zenitsu-agatsuma-lightning-pose-with-box",
+      "aspectRatio": 1.424165,
+      "displayImage": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-554w.webp",
+      "optimizedImage": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-554w.webp",
+      "thumbnail": "/catalogue/zenitsu-agatsuma-lightning-pose-with-box-bac615a7c0-360w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 62,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.13 (1).jpeg",
+      "sha256": "030dc6a1c9ab8084a635ac8ddf49c3ecd149aae9c0b6fa314e23148353011188",
+      "websiteProductId": "cristiano-ronaldo-portugal-kit",
+      "duplicateOf": 24,
+      "status": "duplicate",
+      "name": "Cristiano Ronaldo · Portugal kit",
+      "franchise": "Football",
+      "category": "Action Figures",
+      "slug": "cristiano-ronaldo-portugal-kit",
+      "aspectRatio": 0.430627,
+      "displayImage": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-327w.webp",
+      "optimizedImage": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-419w.webp",
+      "thumbnail": "/catalogue/cristiano-ronaldo-portugal-kit-b42ed06aeb-155w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 63,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.13.jpeg",
+      "sha256": "eaab5b48f9d1e6a458f3cbf9e019caa462be469485ac7ff49094d4502458619c",
+      "websiteProductId": "lionel-messi-argentina-kit",
+      "duplicateOf": 19,
+      "status": "duplicate",
+      "name": "Lionel Messi · Argentina kit",
+      "franchise": "Football",
+      "category": "Action Figures",
+      "slug": "lionel-messi-argentina-kit",
+      "aspectRatio": 0.450758,
+      "displayImage": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-343w.webp",
+      "optimizedImage": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-476w.webp",
+      "thumbnail": "/catalogue/lionel-messi-argentina-kit-0cc41d7055-162w.webp",
+      "qualityStatus": "reviewed cutout",
+      "isolation": "clean",
+      "manualRetouchRecommended": false,
+      "identityStatus": "confident"
+    },
+    {
+      "sourceIndex": 64,
+      "sourceFilename": "WhatsApp Image 2026-08-20 at 16.10.14.jpeg",
+      "sha256": "6083b3b559b991eea4165792d071c9b087f34c19dab49dff9d5b5dfc0f9b1a7b",
+      "websiteProductId": "itachi-uchiha",
+      "duplicateOf": null,
+      "status": "included",
+      "name": "Itachi Uchiha · crow diorama",
+      "franchise": "Naruto",
+      "category": "Action Figures",
+      "slug": "itachi-uchiha",
+      "aspectRatio": 0.596262,
+      "displayImage": "/catalogue/itachi-uchiha-84a298631c-453w.webp",
+      "optimizedImage": "/catalogue/itachi-uchiha-84a298631c-638w.webp",
+      "thumbnail": "/catalogue/itachi-uchiha-84a298631c-215w.webp",
+      "qualityStatus": "reviewed cutout / source-limited detail",
+      "isolation": "clean",
+      "manualRetouchRecommended": true,
+      "identityStatus": "confident"
+    }
+  ]
+}

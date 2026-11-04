@@ -1,0 +1,293 @@
+[
+  {
+    "id": "kakashi-hatake",
+    "name": "Kakashi Hatake",
+    "universe": "Naruto",
+    "category": "Action Figures",
+    "image": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+    "small": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+    "width": 492,
+    "height": 704,
+    "accent": "#82c4d8",
+    "story": "A calm presence. An unmistakable silhouette.",
+    "sourceIndex": 10,
+    "alt": "Kakashi Hatake collectible figure, isolated from the supplied product photograph",
+    "variants": [
+      {
+        "src": "/catalogue/kakashi-hatake-10fdb2d04b-252w.webp",
+        "width": 252,
+        "height": 360
+      },
+      {
+        "src": "/catalogue/kakashi-hatake-10fdb2d04b-492w.webp",
+        "width": 492,
+        "height": 704
+      }
+    ]
+  },
+  {
+    "id": "naruto-uzumaki",
+    "name": "Naruto Uzumaki",
+    "universe": "Naruto",
+    "category": "Action Figures",
+    "image": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+    "small": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+    "width": 476,
+    "height": 691,
+    "accent": "#f6b66c",
+    "story": "All that energy. In one small moment.",
+    "sourceIndex": 13,
+    "alt": "Naruto Uzumaki collectible figure, isolated from the supplied product photograph",
+    "variants": [
+      {
+        "src": "/catalogue/naruto-uzumaki-8f44533ec4-248w.webp",
+        "width": 248,
+        "height": 360
+      },
+      {
+        "src": "/catalogue/naruto-uzumaki-8f44533ec4-476w.webp",
+        "width": 476,
+        "height": 691
+      }
+    ]
+  },
+  {
+    "id": "nezuko-kamado",
+    "name": "Nezuko Kamado",
+    "universe": "Demon Slayer",
+    "category": "Action Figures",
+    "image": "/catalogue/nezuko-kamado-70783fcc25-412w.webp",
+    "small": "/catalogue/nezuko-kamado-70783fcc25-412w.webp",
+    "width": 412,
+    "height": 605,
+    "accent": "#e8a2b6",
+    "story": "A little softness. A lot of spirit.",
+    "sourceIndex": 1,
+    "alt": "Nezuko Kamado collectible figure, isolated from the supplied product photograph",
+    "variants": [
+      {
+        "src": "/catalogue/nezuko-kamado-70783fcc25-245w.webp",
+        "width": 245,
+        "height": 360
+      },
+      {
+        "src": "/catalogue/nezuko-kamado-70783fcc25-412w.webp",
+        "width": 412,
+        "height": 605
+      }
+    ]
+  },
+  {
+    "id": "monkey-d-luffy",
+    "name": "Monkey D. Luffy",
+    "universe": "One Piece",
+    "category": "Action Figures",
+    "image": "/catalogue/monkey-d-luffy-4e4d528608-638w.webp",
+    "small": "/catalogue/monkey-d-luffy-4e4d528608-638w.webp",
+    "width": 638,
+    "height": 702,
+    "accent": "#d6a45c",
+    "story": "Adventure starts with a familiar smile.",
+    "sourceIndex": 2,
+    "alt": "Monkey D. Luffy collectible figure, isolated from the supplied product photograph",
+    "variants": [
+      {
+        "src": "/catalogue/monkey-d-luffy-4e4d528608-327w.webp",
+        "width": 327,
+        "height": 360
+      },
+      {
+        "src": "/catalogue/monkey-d-luffy-4e4d528608-638w.webp",
+        "width": 638,
+        "height": 702
+      }
+    ]
+  },
+  {
+    "id": "goku-ultra-instinct",
+    "name": "Goku · Ultra Instinct",
+    "universe": "Dragon Ball",
+    "category": "Action Figures",
+    "image": "/hero/goku-ultra-instinct-8ab482da5e-372w.webp",
+    "small": "/hero/goku-ultra-instinct-8ab482da5e-333w.webp",
+    "width": 372,
+    "height": 848,
+    "accent": "#c4c9e9",
+    "story": "A presence that needs no introduction.",
+    "sourceIndex": 5,
+    "alt": "Goku · Ultra Instinct collectible figure, isolated from the supplied product photograph",
+    "variants": [
+      {
+        "src": "/hero/goku-ultra-instinct-8ab482da5e-158w.webp",
+        "width": 158,
+        "height": 360
+      },
+      {
+        "src": "/hero/goku-ultra-instinct-8ab482da5e-333w.webp",
+        "width": 333,
+        "height": 760
+      },
+      {
+        "src": "/hero/goku-ultra-instinct-8ab482da5e-372w.webp",
+        "width": 372,
+        "height": 848
+      }
+    ],
+    "presentationNote": "Figure-only cinematic view; transparent support/base preserved in full catalogue photograph. Manual transparent-plastic matte recommended."
+  },
+  {
+    "id": "kyojuro-rengoku",
+    "name": "Kyojuro Rengoku",
+    "universe": "Demon Slayer",
+    "category": "Action Figures",
+    "image": "/hero/kyojuro-rengoku-9fa392c6f9-383w.webp",
+    "small": "/hero/kyojuro-rengoku-9fa392c6f9-332w.webp",
+    "width": 383,
+    "height": 876,
+    "accent": "#ed9168",
+    "story": "Bring a little fire to your collection.",
+    "sourceIndex": 18,
+    "alt": "Kyojuro Rengoku collectible figure, isolated from the supplied product photograph",
+    "variants": [
+      {
+        "src": "/hero/kyojuro-rengoku-9fa392c6f9-157w.webp",
+        "width": 157,
+        "height": 360
+      },
+      {
+        "src": "/hero/kyojuro-rengoku-9fa392c6f9-332w.webp",
+        "width": 332,
+        "height": 760
+      },
+      {
+        "src": "/hero/kyojuro-rengoku-9fa392c6f9-383w.webp",
+        "width": 383,
+        "height": 876
+      }
+    ]
+  },
+  {
+    "id": "tanjiro-kamado",
+    "name": "Tanjiro Kamado",
+    "universe": "Demon Slayer",
+    "category": "Action Figures",
+    "image": "/hero/tanjiro-kamado-ee2ab422e2-1098w.webp",
+    "small": "/hero/tanjiro-kamado-ee2ab422e2-707w.webp",
+    "width": 1098,
+    "height": 1180,
+    "accent": "#77c1c2",
+    "story": "A favourite scene, made tangible.",
+    "sourceIndex": 30,
+    "alt": "Tanjiro Kamado collectible figure, isolated from the supplied product photograph",
+    "variants": [
+      {
+        "src": "/hero/tanjiro-kamado-ee2ab422e2-335w.webp",
+        "width": 335,
+        "height": 360
+      },
+      {
+        "src": "/hero/tanjiro-kamado-ee2ab422e2-707w.webp",
+        "width": 707,
+        "height": 760
+      },
+      {
+        "src": "/hero/tanjiro-kamado-ee2ab422e2-1098w.webp",
+        "width": 1098,
+        "height": 1180
+      }
+    ]
+  },
+  {
+    "id": "roronoa-zoro",
+    "name": "Roronoa Zoro",
+    "universe": "One Piece",
+    "category": "Action Figures",
+    "image": "/hero/roronoa-zoro-948d0494b8-913w.webp",
+    "small": "/hero/roronoa-zoro-948d0494b8-760w.webp",
+    "width": 913,
+    "height": 802,
+    "accent": "#b0bb78",
+    "story": "For the ones who take their own path.",
+    "sourceIndex": 39,
+    "alt": "Roronoa Zoro collectible figure, isolated from the supplied product photograph",
+    "variants": [
+      {
+        "src": "/hero/roronoa-zoro-948d0494b8-360w.webp",
+        "width": 360,
+        "height": 316
+      },
+      {
+        "src": "/hero/roronoa-zoro-948d0494b8-760w.webp",
+        "width": 760,
+        "height": 668
+      },
+      {
+        "src": "/hero/roronoa-zoro-948d0494b8-913w.webp",
+        "width": 913,
+        "height": 802
+      }
+    ]
+  },
+  {
+    "id": "sanji",
+    "name": "Sanji",
+    "universe": "One Piece",
+    "category": "Action Figures",
+    "image": "/catalogue/sanji-e07f4f8fd7-498w.webp",
+    "small": "/catalogue/sanji-e07f4f8fd7-382w.webp",
+    "width": 498,
+    "height": 991,
+    "accent": "#e8bb77",
+    "story": "Every detail has its own character.",
+    "sourceIndex": 42,
+    "alt": "Sanji collectible figure, isolated from the supplied product photograph",
+    "variants": [
+      {
+        "src": "/catalogue/sanji-e07f4f8fd7-181w.webp",
+        "width": 181,
+        "height": 360
+      },
+      {
+        "src": "/catalogue/sanji-e07f4f8fd7-382w.webp",
+        "width": 382,
+        "height": 760
+      },
+      {
+        "src": "/catalogue/sanji-e07f4f8fd7-498w.webp",
+        "width": 498,
+        "height": 991
+      }
+    ]
+  },
+  {
+    "id": "itachi-uchiha",
+    "name": "Itachi Uchiha",
+    "universe": "Naruto",
+    "category": "Action Figures",
+    "image": "/catalogue/itachi-uchiha-84a298631c-638w.webp",
+    "small": "/catalogue/itachi-uchiha-84a298631c-453w.webp",
+    "width": 638,
+    "height": 1070,
+    "accent": "#c38b8a",
+    "story": "The characters that stay with you.",
+    "sourceIndex": 64,
+    "alt": "Itachi Uchiha collectible figure, isolated from the supplied product photograph",
+    "variants": [
+      {
+        "src": "/catalogue/itachi-uchiha-84a298631c-215w.webp",
+        "width": 215,
+        "height": 360
+      },
+      {
+        "src": "/catalogue/itachi-uchiha-84a298631c-453w.webp",
+        "width": 453,
+        "height": 760
+      },
+      {
+        "src": "/catalogue/itachi-uchiha-84a298631c-638w.webp",
+        "width": 638,
+        "height": 1070
+      }
+    ]
+  }
+]

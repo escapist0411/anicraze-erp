@@ -1,0 +1,22 @@
+{
+  "sourceCount": 64,
+  "uniqueCatalogueCount": 55,
+  "duplicatesExcluded": 9,
+  "uncertainIdentities": 3,
+  "manualRetouchRecommended": 33,
+  "cutouts": 43,
+  "photoFallbacks": 12,
+  "derivativesGenerated": 168,
+  "derivativeBytes": 8224448,
+  "originalBytes": 6046441,
+  "uniqueOriginalBytes": 5314713,
+  "catalogueLargestVariantBytes": 4054398,
+  "catalogueLargestVariantReductionPercent": 23.7,
+  "largestAsset": {
+    "bytes": 206464,
+    "path": "public/catalogue/hulk-and-hulkbuster-paired-figures-e94335b555-831w.webp"
+  },
+  "heroFullBytes": 705252,
+  "heroMobileBytes": 552902,
+  "sourceHashesUnchanged": 64
+}

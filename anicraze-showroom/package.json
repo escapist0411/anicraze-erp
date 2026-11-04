@@ -1,0 +1,32 @@
+{
+  "name": "anicraze-showroom",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4174",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4174",
+    "qa": "node scripts/catalogue-qa.mjs",
+    "qa:milestone": "node scripts/qa.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.0.0",
+    "gsap": "^3.13.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.0.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "playwright": "^1.56.0",
+    "typescript": "^5.9.0",
+    "vite": "^6.4.0"
+  }
+}

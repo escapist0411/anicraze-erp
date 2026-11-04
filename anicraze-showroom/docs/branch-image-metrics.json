@@ -1,0 +1,64 @@
+[
+  {
+    "branch": "elpro",
+    "source": "assets/branches/elpro-retail-concept-source.png",
+    "sourceSha256": "5ffbad98f3172c59e1a2d55cee65536b4491a015e347036b565ab2e2cddc7115",
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "provenance": "AI-generated illustrative retail concept; not an actual branch photograph",
+    "variants": [
+      {
+        "src": "/branches/elpro-retail-concept-5ffbad98f3-640w.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 71688,
+        "quality": 84
+      },
+      {
+        "src": "/branches/elpro-retail-concept-5ffbad98f3-960w.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 138188,
+        "quality": 84
+      },
+      {
+        "src": "/branches/elpro-retail-concept-5ffbad98f3-1440w.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 256600,
+        "quality": 84
+      }
+    ]
+  },
+  {
+    "branch": "westend",
+    "source": "assets/branches/westend-retail-concept-source.png",
+    "sourceSha256": "5c42ed73478b37cffc698d673ec265fc3d6f71d06dd6c721c7ba7440ead00a67",
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "provenance": "AI-generated illustrative retail concept; not an actual branch photograph",
+    "variants": [
+      {
+        "src": "/branches/westend-retail-concept-5c42ed7347-640w.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 50884,
+        "quality": 84
+      },
+      {
+        "src": "/branches/westend-retail-concept-5c42ed7347-960w.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 97776,
+        "quality": 84
+      },
+      {
+        "src": "/branches/westend-retail-concept-5c42ed7347-1440w.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 182440,
+        "quality": 84
+      }
+    ]
+  }
+]

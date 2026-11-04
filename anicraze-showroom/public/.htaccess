@@ -1,0 +1,36 @@
+# Public showroom only. This parent directory also contains protected services.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Never apply these public-site rules to ERP/API/other subdomain virtual hosts.
+RewriteCond %{HTTP_HOST} !^(www\.)?anicraze\.com(?::[0-9]+)?$ [NC]
+RewriteRule ^ - [L]
+
+# Preserve protected and historical service paths; do not rewrite their routes.
+RewriteRule ^(?:api|erp|pundiapi|staging|staging-api)(?:/|$) - [L,NC]
+
+# Cache only content-addressed showroom files, and only on the public hosts.
+RewriteRule ^assets/[^/]+-[A-Za-z0-9_-]{8}\.(?:js|css)$ - [E=ANICRAZE_PUBLIC_IMMUTABLE:1]
+RewriteRule ^(?:branches|catalogue|hero)/[^/]+-[a-f0-9]{10}-[0-9]+w\.webp$ - [E=ANICRAZE_PUBLIC_IMMUTABLE:1]
+RewriteRule ^(?:index\.html)?$ - [E=ANICRAZE_PUBLIC_HTML:1]
+RewriteRule ^products/?$ - [E=ANICRAZE_PUBLIC_HTML:1]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ - [E=ANICRAZE_PUBLIC_HTML:1]
+
+RewriteRule ^$ index.html [L]
+
+# /products is both a client route and a real directory of older image assets.
+RewriteRule ^products/?$ index.html [L]
+
+# Serve real files/directories normally; use the SPA only for other public URLs.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header set Cache-Control "public, max-age=31536000, immutable" env=ANICRAZE_PUBLIC_IMMUTABLE
+Header set Cache-Control "no-cache, max-age=0, must-revalidate" env=ANICRAZE_PUBLIC_HTML
+Header set Cache-Control "no-cache, max-age=0, must-revalidate" env=REDIRECT_ANICRAZE_PUBLIC_HTML
+</IfModule>
