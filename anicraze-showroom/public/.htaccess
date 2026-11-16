@@ -11,7 +11,7 @@ RewriteRule ^(?:api|erp|pundiapi|staging|staging-api)(?:/|$) - [L,NC]
 
 # Cache only content-addressed showroom files, and only on the public hosts.
 RewriteRule ^assets/[^/]+-[A-Za-z0-9_-]{8}\.(?:js|css)$ - [E=ANICRAZE_PUBLIC_IMMUTABLE:1]
-RewriteRule ^(?:branches|catalogue|hero)/[^/]+-[a-f0-9]{10}-[0-9]+w\.webp$ - [E=ANICRAZE_PUBLIC_IMMUTABLE:1]
+RewriteRule ^(?:branches|catalogue|hero)/(?:refined/)?[^/]+-[a-f0-9]{10}-[0-9]+w\.webp$ - [E=ANICRAZE_PUBLIC_IMMUTABLE:1]
 RewriteRule ^(?:index\.html)?$ - [E=ANICRAZE_PUBLIC_HTML:1]
 RewriteRule ^products/?$ - [E=ANICRAZE_PUBLIC_HTML:1]
 RewriteCond %{REQUEST_FILENAME} !-f

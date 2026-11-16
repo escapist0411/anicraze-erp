@@ -78,12 +78,10 @@ func main() throws {
         // whichever single figure happens to have the largest foreground area.
         let cropped = try mask.generateMaskedImage(ofInstances: mask.allInstances, from: handler, croppedToInstancesExtent: true)
         try imagePNG(cropped, context).write(to: output.appendingPathComponent(String(format: "%02d.png", row.index)), options: .atomic)
-        if row.index == 5 || row.index == 18 {
-            // Source-coordinate masks allow restricted manual restoration of
-            // genuine clear/display bases omitted by automatic segmentation.
-            let full = try mask.generateMaskedImage(ofInstances: mask.allInstances, from: handler, croppedToInstancesExtent: false)
-            try imagePNG(full, context).write(to: output.appendingPathComponent(String(format: "%02d-full.png", row.index)), options: .atomic)
-        }
+        // Source-coordinate alpha is needed for background decontamination and
+        // hand-reviewed repairs. RGB always comes from the supplied photograph.
+        let full = try mask.generateMaskedImage(ofInstances: mask.allInstances, from: handler, croppedToInstancesExtent: false)
+        try imagePNG(full, context).write(to: output.appendingPathComponent(String(format: "%02d-full.png", row.index)), options: .atomic)
         count += 1
         print("EXTRACTED \(row.index) — \(mask.allInstances.count) foreground instance(s)")
     }
