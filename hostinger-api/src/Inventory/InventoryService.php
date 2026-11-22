@@ -56,7 +56,7 @@ final class InventoryService
         $count = $this->database->prepare('SELECT COUNT(*)' . $from . $clause);
         $count->execute($params);
         $total = (int) $count->fetchColumn();
-        $statement = $this->database->prepare('SELECT i.*,i.available_quantity*i.average_cost AS inventory_value,p.sku,p.barcode,p.name AS product_name,p.reorder_level,c.name AS category_name,'
+        $statement = $this->database->prepare('SELECT i.*,i.available_quantity*i.average_cost AS inventory_value,i.available_quantity*p.selling_price AS inventory_selling_value,p.sku,p.barcode,p.name AS product_name,p.reorder_level,c.name AS category_name,'
             . 's.name AS store_name,w.name AS warehouse_name,(SELECT MAX(m.created_at) FROM inventory_movements m WHERE m.inventory_id=i.id) AS last_movement_at'
             . $from . $clause . ' ORDER BY p.name,i.id LIMIT ' . (int) $size . ' OFFSET ' . (int) (($page - 1) * $size));
         $statement->execute($params);
@@ -71,7 +71,7 @@ final class InventoryService
     public function get(array $actor, string $id): array
     {
         $this->operator($actor);
-        $statement = $this->database->prepare('SELECT i.*,i.available_quantity*i.average_cost AS inventory_value,'
+        $statement = $this->database->prepare('SELECT i.*,i.available_quantity*i.average_cost AS inventory_value,i.available_quantity*p.selling_price AS inventory_selling_value,'
             . 'p.sku,p.barcode,p.name AS product_name,p.reorder_level,c.name AS category_name,'
             . 's.name AS store_name,w.name AS warehouse_name,'
             . '(SELECT MAX(m.created_at) FROM inventory_movements m WHERE m.inventory_id=i.id) AS last_movement_at '
@@ -88,7 +88,7 @@ final class InventoryService
     public function stockReport(array $actor): array
     {
         $this->operator($actor);
-        $statement = $this->database->query('SELECT i.*,i.available_quantity*i.average_cost AS inventory_value,'
+        $statement = $this->database->query('SELECT i.*,i.available_quantity*i.average_cost AS inventory_value,i.available_quantity*p.selling_price AS inventory_selling_value,'
             . 'p.sku,p.barcode,p.name AS product_name,p.reorder_level,c.name AS category_name,s.name AS store_name,w.name AS warehouse_name,'
             . '(SELECT MAX(m.created_at) FROM inventory_movements m WHERE m.inventory_id=i.id) AS last_movement_at '
             . 'FROM inventory i JOIN products p ON p.id=i.product_id JOIN categories c ON c.id=p.category_id '
@@ -198,7 +198,7 @@ final class InventoryService
             'total_quantity' => $available + (int) $row['reserved_quantity'] + (int) $row['damaged_quantity'] + (int) $row['in_transit_quantity'],
             'maximum_stock' => null,
             'average_cost' => $row['average_cost'], 'last_purchase_cost' => $row['last_purchase_cost'],
-            'inventory_value' => $value, 'stock_level' => $available === 0 ? 'OUT_OF_STOCK'
+            'inventory_value' => $value, 'inventory_selling_value' => $row['inventory_selling_value'], 'stock_level' => $available === 0 ? 'OUT_OF_STOCK'
                 : ($available <= (int) $row['reorder_level'] ? 'LOW_STOCK' : 'HEALTHY'),
             'reorder_recommended' => $available <= (int) $row['reorder_level'],
             'last_movement_at' => $row['last_movement_at'] === null ? null : str_replace(' ', 'T', $row['last_movement_at']) . 'Z',

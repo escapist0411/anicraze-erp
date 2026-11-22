@@ -38,7 +38,7 @@ $writer = new ProductWriteService($db); $products = new ProductService($db); $en
 $value = new ValuationService($db); $inventory = new InventoryService($db);
 $original = $db->query('SELECT id,sku,barcode FROM products ORDER BY id')->fetchAll();
 $check(count($original)===160,'Clean original catalogue');
-$zero = $value->get($owner);$check($zero['total_units']===0 && $zero['cost_value']==='0.00' && $zero['selling_value']==='0.00','Zero valuation');
+$zero = $value->get($owner);$check($zero['total_units']===0 && $zero['selling_value']==='0.00' && !array_key_exists('cost_value',$zero),'Zero valuation');
 $qa = $writer->create($owner,['name'=>'QA PRODUCT - AUTO BARCODE','category_id'=>$category,'selling_price'=>'499.00']);
 $check($qa['status']==='ACTIVE' && $qa['purchase_price']==='0.00','Default active and optional cost');
 $check($qa['sku']===$qa['barcode'] && preg_match('/^ANI-ACT-\d{6}$/D',$qa['barcode'])===1,'Canonical generated barcode');
@@ -66,7 +66,7 @@ $check($batch['total_products']===1 && $batch['total_units']===10 && $batch['ite
 $q=$db->prepare('SELECT average_cost,last_purchase_cost FROM inventory WHERE product_id=? AND warehouse_id=?');$q->execute([$qa['id'],$warehouse]);$check($q->fetch()===['average_cost'=>'100.00','last_purchase_cost'=>'100.00'],'Direct entry snapshots known purchase cost');
 $check($batch['created_by_id']===$ownerId && $batch['warehouse_id']===$warehouse && str_starts_with($batch['reference_number'],'SE-'),'Actor location reference traceability');
 $check($entry->create($owner,$body)['id']===$batch['id'],'Retry returns same batch');
-$cost=$value->get($owner);$check($cost['total_units']===10 && $cost['cost_value']==='1000.00' && $cost['selling_value']==='4990.00','Available stock current-price valuation');
+$selling=$value->get($owner);$check($selling['total_units']===10 && $selling['selling_value']==='4990.00' && !array_key_exists('cost_value',$selling),'Available stock selling-only valuation');
 $changed=$body;$changed['items'][0]['quantity']=11;$fails(fn()=>$entry->create($owner,$changed),409,'Same key changed quantity rejected');
 $changed=$body;$changed['warehouse_id']=$elpro;$fails(fn()=>$entry->create($owner,$changed),422,'Shop cannot masquerade as warehouse');
 foreach([0,-1,1.5,'2',1000001] as $bad){$b=$body;$b['idempotency_key']=Uuid::v4();$b['items'][0]['quantity']=$bad;$fails(fn()=>$entry->create($owner,$b),422,'Invalid quantity '.gettype($bad));}
@@ -77,14 +77,16 @@ $check($managerBatch['created_by_id']===$managerId && $managerBatch['items'][0][
 foreach(['preview','create'] as $method)$fails(fn()=>$entry->$method($sales,$body),403,'Sales denied '.$method);
 $fails(fn()=>$entry->list($sales),403,'Sales denied entry history');$fails(fn()=>$entry->get($sales,$batch['id']),403,'Sales denied entry document');
 $fails(fn()=>$value->get($sales),403,'Sales denied valuation');
-$writer->update($owner,$qa['id'],['purchase_price'=>125]);$cost=$value->get($owner);
-$check($cost['cost_value']==='1500.00' && $cost['selling_value']==='5988.00' && $cost['total_units']===12,'Later cost edit refreshes valuation without stock changes');
+foreach($value->get($owner)['locations'] as $location)$check(!array_key_exists('cost_value',$location),'Location payload has no cost valuation');
+$check(array_keys($value->get($owner))===['total_units','selling_value','locations','basis'],'Selling-only valuation contract');
+$writer->update($owner,$qa['id'],['purchase_price'=>125]);$selling=$value->get($owner);
+$check($selling['selling_value']==='5988.00' && $selling['total_units']===12 && $products->find($owner,'id',$qa['id'])['purchase_price']==='125.00','Later purchase-price edit preserves selling valuation and stock');
 $transfer=(new TransferService($db))->create($owner,['idempotency_key'=>Uuid::v4(),'source_warehouse_id'=>$warehouse,'target_store_id'=>$elpro,'items'=>[['product_id'=>$qa['id'],'quantity'=>4]]]);
 $check($transfer['status']==='COMPLETED','New product direct transfer');
 $check($value->get($owner)['total_units']===12,'Transfer does not double count global units');
 $wh=$value->get($owner,['warehouse_id'=>$warehouse]);$shop=$value->get($owner,['store_id'=>$elpro]);$west=$value->get($owner,['store_id'=>$westend]);
-$check($wh['total_units']===8 && $wh['cost_value']==='1000.00' && $wh['selling_value']==='3992.00','Warehouse-only valuation');
-$check($shop['total_units']===4 && $shop['cost_value']==='500.00' && $shop['selling_value']==='1996.00','Elpro-only valuation');
+$check($wh['total_units']===8 && $wh['selling_value']==='3992.00','Warehouse-only valuation');
+$check($shop['total_units']===4 && $shop['selling_value']==='1996.00','Elpro-only valuation');
 $check($west['total_units']===0 && $west['selling_value']==='0.00','Westend has no global leakage');
 $billing=new BillingService($db);$shopProducts=$billing->products($sales,$elpro,null,$qa['barcode']);
 $check($shopProducts['product_id']===$qa['id'],'POS barcode recognizes stocked new product');
@@ -94,10 +96,11 @@ $receipt=(new ReceiptService($db))->create($manager,['warehouse_id'=>$warehouse,
 $receipts=new ReceiptService($db);$receipts->scan($manager,$receipt['id'],$blank['barcode'],Uuid::v4());$receipts->finalize($manager,$receipt['id']);
 $check($value->get($owner)['total_units']===13,'Existing scan-to-godown flow still recognizes generated barcode');
 $dashboard=(new OwnerDashboardService($db))->get($owner,[]);$valuation=$value->get($owner);
-$check($dashboard['inventory_summary']['cost_value']===$valuation['cost_value'] && $dashboard['inventory_summary']['selling_value']===$valuation['selling_value'],'Dashboard shares valuation authority');
+$check(array_key_exists('cost_of_goods_sold',$dashboard['kpis']) && array_key_exists('gross_profit',$dashboard['kpis']),'Finance dashboard fields preserved');
+$check($dashboard['inventory_summary']['selling_value']===$valuation['selling_value'] && !array_key_exists('cost_value',$dashboard['inventory_summary']) && !array_key_exists('inventory_value',$dashboard['inventory_summary']),'Dashboard shares valuation authority');
 $multi=['warehouse_id'=>$warehouse,'idempotency_key'=>Uuid::v4(),'items'=>[['product_id'=>$qa['id'],'quantity'=>1],['product_id'=>$blank['id'],'quantity'=>1000000]]];
 $multiBatch=$entry->create($owner,$multi);$check($multiBatch['total_products']===2 && $multiBatch['total_units']===1000001,'Multi product large-quantity batch');
-$check($value->get($owner)['cost_value']==='1625.00','Zero purchase price contributes zero cost');
+$expectedSelling=$db->query('SELECT SUM(i.available_quantity*p.selling_price) FROM inventory i JOIN products p ON p.id=i.product_id')->fetchColumn();$check($value->get($owner)['selling_value']===$expectedSelling,'Unknown purchase price never prevents selling valuation');
 // Inject an actual second-row write failure only in this disposable database.
 $ids=array_column($entry->preview($owner,$multi)['items'],'inventory_id');sort($ids);$failId=$ids[1];
 $snapshot=$db->query('SELECT id,available_quantity FROM inventory ORDER BY id')->fetchAll();$adjustments=(int)$db->query('SELECT COUNT(*) FROM stock_adjustments')->fetchColumn();
