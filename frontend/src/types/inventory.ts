@@ -10,3 +10,9 @@ export interface StockReceiptItem {id:string;product_id:string;variant_id:string
 export interface StockReceipt {id:string;reference_number:string;warehouse_id:string;status:'DRAFT'|'READY_FOR_BARCODE'|'READY_FOR_SCAN'|'COMPLETED'|'CANCELLED';supplier_name:string|null;invoice_number:string|null;purchase_date:string|null;notes:string|null;items:StockReceiptItem[];total_products:number;total_expected:number;total_scanned:number;total_purchase_value:string;completed_at:string|null;created_at:string}
 export interface StockPdfImportRow {detected_product:string;suggested_product_id:string|null;suggested_product_name:string|null;quantity:number;unit_cost:string;status:'Matched'|'Needs Review'|'Not Found'}
 export interface StockPdfImportPreview {rows:StockPdfImportRow[];readable_text:boolean;message:string}
+
+export interface LocationValuation {id:string;kind:'store'|'warehouse';name:string;code:string;total_units:number;cost_value:string;selling_value:string}
+export interface InventoryValuation {total_units:number;cost_value:string;selling_value:string;locations:LocationValuation[];basis:string}
+export interface DirectStockEntryRequest {warehouse_id:string;idempotency_key:string;notes?:string;items:{product_id:string;quantity:number;expected_quantity?:number}[]}
+export interface StockEntryReview {warehouse_id:string;warehouse_name:string;total_products:number;total_units:number;items:{inventory_id:string;product_id:string;product_name:string;sku:string;barcode:string;current_quantity:number;added_quantity:number;final_quantity:number}[]}
+export interface StockEntryBatch extends StockEntryReview {id:string;reference_number:string;status:string;created_by_id:string;actor_name:string;created_at:string;notes:string}

@@ -30,7 +30,8 @@ function ManagementDashboard() {
   const kpis=[
     {label:'Net sales',value:formatCurrency(data.kpis.net_sales),change:'Live',trend:trend.map(x=>x.revenue),tone:'indigo',icon:'revenue'},
     {label:'Estimated operating profit',value:formatCurrency(data.kpis.estimated_net_operating_profit),change:'Live',trend:trend.map(x=>x.revenue),tone:'emerald',icon:'profit'},
-    {label:'Inventory value',value:formatCurrency(data.inventory_summary.inventory_value),change:'Live',trend:[data.inventory_summary.available_units],tone:'amber',icon:'inventory'},
+    {label:'Inventory Cost Value',value:formatCurrency(data.inventory_summary.cost_value),change:'Live',trend:[data.inventory_summary.available_units],tone:'amber',icon:'inventory'},
+    {label:'Inventory Selling Value',value:formatCurrency(data.inventory_summary.selling_value),change:'Current prices',trend:[data.inventory_summary.available_units],tone:'amber',icon:'inventory'},
     {label:'Orders',value:String(data.kpis.orders),change:'Live',trend:trend.map(x=>x.orders),tone:'rose',icon:'orders'},
     {label:'Expenses',value:formatCurrency(data.kpis.expenses),change:'Live',trend:[Number(data.kpis.expenses)],tone:'orange',icon:'pending'},
     {label:'Low stock',value:String(data.inventory_summary.low_stock_count),change:'Live',trend:[data.inventory_summary.low_stock_count],tone:'violet',icon:'inventory'},

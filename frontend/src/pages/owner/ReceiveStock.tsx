@@ -1,20 +1,18 @@
+import { useProductCatalogue } from '@/hooks/useProductCatalogue';
 import { useMemo, useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ArrowRight, FileUp, Plus, Trash2 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { inventoryService } from '@/services/inventory';
-import { productsService } from '@/services/products.service';
 import { getApiErrorMessage } from '@/lib/api-error';
 import { formatCurrency, formatDateTime } from '@/lib/format';
-import type { BackendProduct } from '@/types/products';
 import type { StockPdfImportRow } from '@/types/inventory';
 import {useAuth} from '@/hooks/useAuth';
 
 type Line={productId:string;variantId:string|null;quantity:number;unitCost:number};
-async function allProducts(){const [a,b]=await Promise.all([productsService.list({page:1,page_size:100,status:'ACTIVE'}),productsService.list({page:2,page_size:100,status:'ACTIVE'})]);const rows=(x:any)=>Array.isArray(x)?x:x.items;return [...rows(a),...rows(b)] as BackendProduct[]}
 
 export default function ReceiveStock(){
- const {user}=useAuth(),base=`/${user?.role||'owner'}`,navigate=useNavigate(),qc=useQueryClient(),products=useQuery({queryKey:['products','receiving'],queryFn:allProducts}),warehouses=useQuery({queryKey:['warehouses'],queryFn:inventoryService.warehouses}),history=useQuery({queryKey:['stock-receipts'],queryFn:inventoryService.receipts}),suppliers=useQuery({queryKey:['suppliers','receiving'],queryFn:inventoryService.receiptSuppliers});
+ const {user}=useAuth(),base=`/${user?.role||'owner'}`,navigate=useNavigate(),qc=useQueryClient(),products=useProductCatalogue(),warehouses=useQuery({queryKey:['warehouses'],queryFn:inventoryService.warehouses}),history=useQuery({queryKey:['stock-receipts'],queryFn:inventoryService.receipts}),suppliers=useQuery({queryKey:['suppliers','receiving'],queryFn:inventoryService.receiptSuppliers});
  const [lines,setLines]=useState<Line[]>([{productId:'',variantId:null,quantity:1,unitCost:0}]),[supplierId,setSupplierId]=useState(''),[supplier,setSupplier]=useState(''),[createPayable,setCreatePayable]=useState(false),[invoice,setInvoice]=useState(''),[notes,setNotes]=useState(''),[paymentOption,setPaymentOption]=useState(''),[initiallyPaid,setInitiallyPaid]=useState(0),[paymentMethod,setPaymentMethod]=useState('BANK_TRANSFER'),[dueDate,setDueDate]=useState(''),[remindAt,setRemindAt]=useState(''),[pdfRows,setPdfRows]=useState<StockPdfImportRow[]>([]),[pdfMessage,setPdfMessage]=useState('');
  const byId=useMemo(()=>new Map((products.data||[]).map(p=>[p.id,p])),[products.data]);
  const save=useMutation({mutationFn:()=>{const warehouse=warehouses.data?.[0];if(!warehouse)throw new Error('Central Warehouse is unavailable.');if(lines.some(x=>!x.productId||x.quantity<1||x.unitCost<0))throw new Error('Complete every product, quantity, and purchase cost.');if(createPayable&&!supplierId)throw new Error('Select a supplier to track this purchase payment.');if(createPayable&&!paymentOption)throw new Error('Select a purchase payment status.');return inventoryService.createReceipt({warehouse_id:warehouse.id,supplier_name:supplier||null,invoice_number:invoice||null,notes:notes||null,items:lines.map(x=>({product_id:x.productId,variant_id:x.variantId,quantity:x.quantity,unit_cost:x.unitCost})),supplier_id:supplierId||null,payment_option:createPayable?paymentOption:null,initially_paid:createPayable&&paymentOption==='PARTIALLY_PAID'?initiallyPaid:0,initial_payment_method:createPayable&&paymentOption&&paymentOption!=='PAY_LATER'?paymentMethod:null,payment_due_date:createPayable&&dueDate?dueDate:null,payment_remind_at:createPayable&&remindAt?new Date(remindAt).toISOString():null})},onSuccess:async receipt=>{await qc.invalidateQueries({queryKey:['stock-receipts']});navigate(`${base}/barcodes?receipt=${receipt.id}`)}});

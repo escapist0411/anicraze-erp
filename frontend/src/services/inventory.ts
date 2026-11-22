@@ -1,7 +1,15 @@
+import { fetchAllPages } from '@/lib/pagination';
+import type { InventoryValuation, DirectStockEntryRequest, StockEntryReview, StockEntryBatch } from '@/types/inventory';
 import { api, downloadFile, getData } from './api';
 import type { Page, QueryParams } from '@/types/api';
 import type { BarcodeResult, InventoryAlert, InventoryLocation, InventoryRecord, InventorySummary, InventoryTransaction, StockPdfImportPreview, StockReceipt, StockTransfer } from '@/types/inventory';
 export const inventoryService={
+ listAll:(params:QueryParams={})=>fetchAllPages<InventoryRecord>(page=>inventoryService.list({...params,page,page_size:100})),
+ valuation:(params:QueryParams={})=>getData<InventoryValuation>('/inventory/valuation',params),
+ stockEntries:()=>getData<StockEntryBatch[]>('/stock-entries'),
+ previewStockEntry:async(payload:DirectStockEntryRequest)=>(await api.post<{data:StockEntryReview}>('/stock-entries/preview',payload)).data.data,
+ createStockEntry:async(payload:DirectStockEntryRequest)=>(await api.post<{data:StockEntryBatch}>('/stock-entries',payload)).data.data,
+
  list:(params:QueryParams={})=>getData<Page<InventoryRecord>|InventoryRecord[]>('/inventory',params),
  stockReport:()=>getData<InventoryRecord[]>('/inventory/reports/stock'),
  summary:()=>getData<InventorySummary>('/inventory/analytics/summary'),

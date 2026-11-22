@@ -169,7 +169,7 @@ final class ProductWriteService
         }
         $values['product_type'] = $type;
         foreach (['purchase_price', 'selling_price'] as $field) {
-            $values[$field] = self::money($body[$field] ?? 0, false);
+            $values[$field] = self::money($field === 'purchase_price' && ($body[$field] ?? '') === '' ? 0 : ($body[$field] ?? 0), false);
         }
         foreach (['landed_cost', 'mrp', 'minimum_selling_price'] as $field) {
             $values[$field] = self::money($body[$field] ?? null, true);
@@ -219,7 +219,7 @@ final class ProductWriteService
         foreach (['is_serialized', 'is_featured'] as $field) {
             $values[$field] = !empty($body[$field]) ? 1 : 0;
         }
-        $status = strtoupper((string) ($body['status'] ?? 'DRAFT'));
+        $status = strtoupper((string) ($body['status'] ?? 'ACTIVE'));
         if (!in_array($status, ['DRAFT', 'ACTIVE', 'INACTIVE'], true)) {
             throw new ApiException(422, 'validation_error', 'Invalid product status');
         }

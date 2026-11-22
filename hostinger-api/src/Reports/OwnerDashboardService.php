@@ -33,6 +33,7 @@ final class OwnerDashboardService
         $net = self::cents($sales['net_sales']);
         $cogs = self::cents($cost['cost']);
         $orders = (int) $sales['orders'];
+        $valuation = (new \Anicraze\Inventory\ValuationService($this->database))->get($actor);
         $inventory = $this->database->query('SELECT COALESCE(SUM(i.available_quantity*i.average_cost),0) AS inventory_value,'
             . 'COALESCE(SUM(i.available_quantity),0) AS available_units,'
             . 'COALESCE(SUM(i.damaged_quantity),0) AS damaged_units,'
@@ -78,6 +79,8 @@ final class OwnerDashboardService
                 'net_profit' => self::money($net - $cogs),
                 'average_order_value' => self::money($orders > 0 ? intdiv($net, $orders) : 0)],
             'inventory_summary' => ['inventory_value' => $inventory['inventory_value'],
+                'cost_value' => $valuation['cost_value'], 'selling_value' => $valuation['selling_value'],
+                'valuation_basis' => $valuation['basis'],
                 'available_units' => (int) $inventory['available_units'],
                 'low_stock_count' => (int) $inventory['low_stock_count'],
                 'out_of_stock_count' => (int) $inventory['out_of_stock_count'],

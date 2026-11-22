@@ -21,6 +21,8 @@ use Anicraze\Inventory\StockPdfImportService;
 use Anicraze\Inventory\TransferService;
 use Anicraze\Inventory\InventoryService;
 use Anicraze\Inventory\CorrectionService;
+use Anicraze\Inventory\DirectStockEntryService;
+use Anicraze\Inventory\ValuationService;
 use Anicraze\Reports\ReportService;
 use Anicraze\Reports\OwnerDashboardService;
 use Anicraze\Reports\ReportScheduleService;
@@ -75,10 +77,11 @@ final class Application
         $notificationPath = is_string($path) && ($path === '/api/v1/notifications' || str_starts_with($path, '/api/v1/notifications/'));
         $directoryPath = $path === '/api/v1/employees';
         $dashboardPath = $path === '/api/v1/dashboard/owner';
+        $stockEntryPath = $path === '/api/v1/stock-entries' || str_starts_with((string)$path, '/api/v1/stock-entries/');
         $transferPath = is_string($path) && ($path === '/api/v1/stock-transfers' || str_starts_with($path, '/api/v1/stock-transfers/'));
         $inventoryPath = is_string($path) && ($path === '/api/v1/inventory'
             || $path === '/api/v1/inventory/transactions' || $path === '/api/v1/inventory/ledger'
-            || $path === '/api/v1/inventory/analytics/summary' || $path === '/api/v1/inventory/reports/stock'
+            || $path === '/api/v1/inventory/valuation' || $path === '/api/v1/inventory/analytics/summary' || $path === '/api/v1/inventory/reports/stock'
             || $path === '/api/v1/stores' || $path === '/api/v1/warehouses');
         $correctionPath = is_string($path) && ($path === '/api/v1/stock-adjustments'
             || preg_match('#^/api/v1/inventory/[0-9a-fA-F-]{36}/damage$#D', $path) === 1);
@@ -86,7 +89,7 @@ final class Application
             || $path === '/api/v1/invoices' || str_starts_with($path, '/api/v1/invoices/'));
         $reportPath = is_string($path) && str_starts_with($path, '/api/v1/reports/');
         $schedulePath = is_string($path) && ($path === '/api/v1/report-schedules' || str_starts_with($path, '/api/v1/report-schedules/'));
-        if (!in_array($path, $activeAuthPaths, true) && !$productPath && !$referencePath && !$receiptPath && !$supplierPath && !$payablePath && !$notificationPath && !$directoryPath && !$dashboardPath && !$transferPath && !$inventoryPath && !$correctionPath && !$billingPath && !$reportPath && !$schedulePath) {
+        if (!in_array($path, $activeAuthPaths, true) && !$productPath && !$referencePath && !$receiptPath && !$supplierPath && !$payablePath && !$notificationPath && !$directoryPath && !$dashboardPath && !$stockEntryPath && !$transferPath && !$inventoryPath && !$correctionPath && !$billingPath && !$reportPath && !$schedulePath) {
             Response::error(404, 'not_implemented', 'Endpoint not implemented in Hostinger candidate', $requestId);
             return;
         }
@@ -301,6 +304,16 @@ final class Application
                     Response::success($billing->cancel($actor, $matches[1], $body['reason']), 'Invoice cancelled');
                     return;
                 }
+            }
+            if ($stockEntryPath) {
+                $entries = new DirectStockEntryService($database);
+                if ($method === 'GET' && $path === '/api/v1/stock-entries') { Response::success($entries->list($actor), 'Stock entries retrieved'); return; }
+                if ($method === 'POST' && $path === '/api/v1/stock-entries/preview') { Response::success($entries->preview($actor, Request::json()), 'Stock entry review'); return; }
+                if ($method === 'POST' && $path === '/api/v1/stock-entries') { Response::success($entries->create($actor, Request::json()), 'Stock entry completed', 201); return; }
+                if ($method === 'GET' && preg_match('#^/api/v1/stock-entries/([0-9a-fA-F-]{36})$#D', $path, $matches)) { Response::success($entries->get($actor, $matches[1]), 'Stock entry retrieved'); return; }
+            }
+            if ($method === 'GET' && $path === '/api/v1/inventory/valuation') {
+                Response::success((new ValuationService($database))->get($actor, $_GET), 'Current-price inventory valuation'); return;
             }
             if ($inventoryPath && $method === 'GET') {
                 $inventory = new InventoryService($database);

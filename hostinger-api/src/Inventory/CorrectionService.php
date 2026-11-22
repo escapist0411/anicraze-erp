@@ -16,7 +16,7 @@ final class CorrectionService
     {
     }
 
-    public function adjust(array $actor, array $body): array
+    public function adjust(array $actor, array $body, array $incomingCosts = []): array
     {
         $this->operator($actor);
         $reference = $body['reference_number'] ?? null;
@@ -24,7 +24,7 @@ final class CorrectionService
         $lines = $body['items'] ?? null;
         if (!is_string($reference) || mb_strlen(trim($reference)) < 3 || mb_strlen($reference) > 100
             || !is_string($reason) || mb_strlen(trim($reason)) < 2 || mb_strlen($reason) > 255
-            || !is_array($lines) || count($lines) < 1 || count($lines) > 100) {
+            || !is_array($lines) || count($lines) < 1 || count($lines) > 500) {
             throw new ApiException(422, 'validation_error', 'Invalid stock adjustment');
         }
         $normalized = [];
@@ -48,7 +48,7 @@ final class CorrectionService
         $reason = trim($reason);
         $hash = hash('sha256', json_encode([$reason, $normalized], JSON_THROW_ON_ERROR));
         try {
-            return Connection::transaction($this->database, function () use ($actor, $reference, $reason, $normalized, $hash): array {
+            $work = function () use ($actor, $reference, $reason, $normalized, $hash, $incomingCosts): array {
                 $existing = $this->database->prepare('SELECT id,request_hash FROM stock_adjustments WHERE reference_number=? FOR UPDATE');
                 $existing->execute([$reference]);
                 $prior = $existing->fetch();
@@ -77,9 +77,23 @@ final class CorrectionService
                         throw new ApiException(409, 'INSUFFICIENT_STOCK', 'Adjustment would make stock negative');
                     }
                     $item->execute([Uuid::v4(), $id, $inventoryId, $line['change'], $before, $after, $line['batch'], $line['remarks']]);
-                    $update->execute([$after, $inventoryId]);
+                    $unitCost = $row['average_cost'];
+                    if (array_key_exists($inventoryId, $incomingCosts)) {
+                        $unitCost = $incomingCosts[$inventoryId];
+                        if ($line['change'] <= 0 || !is_string($unitCost) || preg_match('/^\d{1,10}\.\d{2}$/D', $unitCost) !== 1) {
+                            throw new ApiException(422, 'validation_error', 'Invalid direct-entry purchase cost');
+                        }
+                        $cents = static function(string $money): int { [$whole, $fraction] = explode('.', $money); return (int)$whole * 100 + (int)$fraction; };
+                        // Same weighted-average rounding as scanned receipt finalization.
+                        $average = intdiv($cents($row['average_cost']) * $before + $cents($unitCost) * $line['change'] + intdiv($after, 2), $after);
+                        $averageMoney = intdiv($average, 100) . '.' . str_pad((string)($average % 100), 2, '0', STR_PAD_LEFT);
+                        $this->database->prepare('UPDATE inventory SET available_quantity=?,average_cost=?,last_purchase_cost=?,updated_at=UTC_TIMESTAMP(6) WHERE id=?')
+                            ->execute([$after, $averageMoney, $unitCost, $inventoryId]);
+                    } else {
+                        $update->execute([$after, $inventoryId]);
+                    }
                     $movement->execute([Uuid::v4(), $inventoryId, $row['product_id'], 'ADJUSTMENT', $line['change'],
-                        $before, $after, $row['average_cost'], 'STOCK_ADJUSTMENT', $id,
+                        $before, $after, $unitCost, 'STOCK_ADJUSTMENT', $id,
                         'adjustment:' . $id . ':' . $inventoryId, $actor['id'], $reference, $line['remarks']]);
                 }
                 $this->audit($actor, 'STOCK_ADJUSTED', $id, ['reference_number' => $reference, 'lines' => count($normalized)]);
@@ -88,7 +102,8 @@ final class CorrectionService
                     'Stock adjustment ' . $reference . ' changed ' . count($normalized) . ' inventory rows.',
                     'STOCK_ADJUSTMENT', $id, 'inventory');
                 return $this->getAdjustment($id);
-            });
+            };
+            return $this->database->inTransaction() ? $work() : Connection::transaction($this->database, $work);
         } catch (PDOException $error) {
             if (($error->errorInfo[0] ?? '') === '23000') {
                 $prior = $this->database->prepare('SELECT id,request_hash FROM stock_adjustments WHERE reference_number=?');
@@ -159,13 +174,13 @@ final class CorrectionService
 
     public function getAdjustment(string $id): array
     {
-        $query = $this->database->prepare('SELECT * FROM stock_adjustments WHERE id=?');
+        $query = $this->database->prepare('SELECT * FROM stock_adjustments WHERE id=?' . ($this->database->inTransaction() ? ' FOR UPDATE' : ''));
         $query->execute([$id]);
         $row = $query->fetch();
         if (!$row) {
             throw new ApiException(404, 'ADJUSTMENT_NOT_FOUND', 'Adjustment not found');
         }
-        $items = $this->database->prepare('SELECT id,inventory_id,quantity_change,batch_number,remarks FROM stock_adjustment_items WHERE adjustment_id=? ORDER BY inventory_id');
+        $items = $this->database->prepare('SELECT id,inventory_id,quantity_change,batch_number,remarks FROM stock_adjustment_items WHERE adjustment_id=? ORDER BY inventory_id' . ($this->database->inTransaction() ? ' FOR UPDATE' : ''));
         $items->execute([$id]);
         return ['id' => $id, 'reference_number' => $row['reference_number'], 'reason' => $row['reason'],
             'status' => $row['status'], 'items' => array_map(static fn (array $item): array => [

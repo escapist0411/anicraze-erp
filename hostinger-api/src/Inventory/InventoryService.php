@@ -60,7 +60,11 @@ final class InventoryService
             . 's.name AS store_name,w.name AS warehouse_name,(SELECT MAX(m.created_at) FROM inventory_movements m WHERE m.inventory_id=i.id) AS last_movement_at'
             . $from . $clause . ' ORDER BY p.name,i.id LIMIT ' . (int) $size . ' OFFSET ' . (int) (($page - 1) * $size));
         $statement->execute($params);
-        return ['items' => array_map($this->serialize(...), $statement->fetchAll()), 'page' => $page,
+        return ['items' => array_map(function(array $row) use ($actor): array {
+            $value = $this->serialize($row);
+            if (!$this->isGlobal($actor)) { unset($value['average_cost'], $value['last_purchase_cost'], $value['inventory_value']); }
+            return $value;
+        }, $statement->fetchAll()), 'page' => $page,
             'page_size' => $size, 'total' => $total, 'pages' => (int) ceil($total / $size)];
     }
 
@@ -140,11 +144,11 @@ final class InventoryService
         $statement = $this->database->prepare('SELECT m.*,i.store_id,i.warehouse_id FROM inventory_movements m JOIN inventory i ON i.id=m.inventory_id WHERE '
             . implode(' AND ', $where) . ' ORDER BY m.created_at DESC LIMIT 200');
         $statement->execute($params);
-        return array_map(static fn (array $row): array => [
+        return array_map(fn (array $row): array => [
             'id' => $row['id'], 'inventory_id' => $row['inventory_id'], 'product_id' => $row['product_id'],
             'store_id' => $row['store_id'], 'warehouse_id' => $row['warehouse_id'],
             'transaction_type' => $row['movement_type'], 'quantity' => (int) $row['quantity_delta'],
-            'quantity_changed' => (int) $row['quantity_delta'], 'unit_cost' => $row['unit_cost'],
+            'quantity_changed' => (int) $row['quantity_delta'], 'unit_cost' => $this->isGlobal($actor) ? $row['unit_cost'] : null,
             'reference_number' => $row['reference_number'] ?? $row['reference_id'], 'remarks' => $row['remarks'],
             'created_at' => str_replace(' ', 'T', $row['created_at']) . 'Z',
         ], $statement->fetchAll());

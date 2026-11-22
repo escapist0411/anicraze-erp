@@ -36,6 +36,7 @@ const navigation: NavigationItem[] = [
   { label: 'Sales', to: 'sales', icon: ShoppingBag, roles: allRoles, permission: 'billing.read' },
   { label: 'Invoices', to: 'invoices', icon: FileText, roles: allRoles, permission: 'billing.read' },
   { label: 'Analytics', to: 'analytics', icon: BarChart3, roles: ['owner', 'manager'] },
+  { label: 'Direct Stock Entry', to: 'direct-stock-entry', icon: PackagePlus, roles: ['owner','manager'], permission: 'inventory.adjust' },
   { label: 'Inward Stock', to: 'receive-stock', icon: PackagePlus, roles: ['owner','manager'], permission: 'inventory.create' },
   { label: 'Barcode Centre', to: 'barcodes', icon: Package, roles: ['owner','manager'], permission: 'products.manage_barcode' },
   { label: 'Scan to Godown', to: 'godown-intake', icon: ScanLine, roles: ['owner','manager'], permission: 'inventory.create' },

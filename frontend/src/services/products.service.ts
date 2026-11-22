@@ -1,3 +1,4 @@
+import { fetchAllPages } from '@/lib/pagination';
 import { api, downloadFile, getData, uploadFile } from './api';
 import type { BackendProduct } from '@/types/products';
 import type { Page, QueryParams } from '@/types/api';
@@ -9,6 +10,7 @@ const normalizeProduct=(product:BackendProduct):BackendProduct=>({...product,
  images:product.images?.map(image=>({...image,file_url:absoluteAsset(image.file_url)??image.file_url})),
 });
 export const productsService={
+ listAll:(params:QueryParams={})=>fetchAllPages<BackendProduct>(page=>productsService.list({...params,page,page_size:100})),
  list:async(params:QueryParams={})=>{const result=await getData<Page<BackendProduct>|BackendProduct[]>('/products',params);return Array.isArray(result)?result.map(normalizeProduct):{...result,items:result.items.map(normalizeProduct)}},
  get:async(id:string)=>normalizeProduct(await getData<BackendProduct>(`/products/${id}`)),
  lookupBarcode:async(barcode:string)=>normalizeProduct(await getData<BackendProduct>(`/products/search/barcode/${encodeURIComponent(barcode)}`)),

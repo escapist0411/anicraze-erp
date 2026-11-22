@@ -1,8 +1,8 @@
+import { useProductCatalogue } from '@/hooks/useProductCatalogue';
 import { useEffect, useRef, useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { ArrowRight, Barcode, Printer, TriangleAlert } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { productsService } from '@/services/products.service';
 import { inventoryService } from '@/services/inventory';
 import { BulkBarcodePrintDialog } from '@/components/inventory/BulkBarcodePrintDialog';
 import { ProductBarcodeDialog } from '@/components/inventory/ProductBarcodeDialog';
@@ -14,21 +14,14 @@ import { formatThermalLabelPrice } from '@/lib/barcode-label';
 const barcodePattern = /^[A-Za-z0-9_-]{4,64}$/;
 const isReady = (product: BackendProduct) => Boolean(product.barcode && barcodePattern.test(product.barcode) && Number.isFinite(Number(product.selling_price)) && Number(product.selling_price) >= 0);
 
-async function allProducts() {
-  const first = await productsService.list({ page: 1, page_size: 100, status: 'ACTIVE' });
-  if (Array.isArray(first)) return first as BackendProduct[];
-  const page = first as Page<BackendProduct>;
-  if (page.pages <= 1) return page.items;
-  const rest = await Promise.all(Array.from({ length: page.pages - 1 }, (_, index) => productsService.list({ page: index + 2, page_size: 100, status: 'ACTIVE' })));
-  return [page.items, ...rest.map(result => Array.isArray(result) ? result : result.items)].flat() as BackendProduct[];
-}
+
 
 export default function BarcodeCentre() {
   const { user } = useAuth();
   const base = `/${user?.role || 'owner'}`;
   const [params] = useSearchParams();
   const receiptId = params.get('receipt');
-  const products = useQuery({ queryKey: ['products', 'barcodes'], queryFn: allProducts });
+  const products = useProductCatalogue();
   const receipt = useQuery({ queryKey: ['stock-receipt', receiptId], queryFn: () => inventoryService.receipt(receiptId!), enabled: Boolean(receiptId) });
   const [single, setSingle] = useState<string | null>(null);
   const [bulk, setBulk] = useState(false);
