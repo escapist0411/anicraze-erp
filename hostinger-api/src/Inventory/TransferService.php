@@ -47,7 +47,7 @@ final class TransferService
                     $this->assertSameRequest($prior, $warehouseId, $storeId, $items);
                     return $this->get($actor, $prior['id']);
                 }
-                $location = $this->database->prepare("SELECT id FROM stores WHERE id=? AND status='ACTIVE'");
+                $location = $this->database->prepare("SELECT id FROM stores WHERE id=? AND status='ACTIVE' FOR UPDATE");
                 $location->execute([$storeId]);
                 if ($location->fetchColumn() === false) {
                     throw new ApiException(422, 'validation_error', 'Destination shop is unavailable');
@@ -131,9 +131,9 @@ final class TransferService
             'shortage_quantity' => 0, 'excess_quantity' => 0, 'discrepancy_note' => null,
         ], $rows);
         return [
-            'id' => $id, 'reference_number' => $transfer['transfer_number'], 'source_store_id' => null,
+            'id' => $id, 'reference_number' => $transfer['transfer_number'], 'source_store_id' => $transfer['source_store_id'],
             'source_warehouse_id' => $transfer['source_warehouse_id'], 'target_store_id' => $transfer['target_store_id'],
-            'target_warehouse_id' => null, 'status' => $transfer['status'], 'remarks' => $transfer['remarks'],
+            'target_warehouse_id' => $transfer['target_warehouse_id'], 'status' => $transfer['status'], 'remarks' => $transfer['remarks'],
             'created_by_id' => $transfer['created_by_id'], 'approved_by_id' => null, 'picked_by_id' => null,
             'packed_by_id' => null, 'dispatched_by_id' => null, 'received_by_id' => null,
             'approved_at' => null, 'picking_started_at' => null, 'picked_at' => null, 'packed_at' => null,

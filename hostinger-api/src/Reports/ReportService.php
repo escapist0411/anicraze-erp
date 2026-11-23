@@ -102,7 +102,7 @@ final class ReportService
             . 'SUM(CASE WHEN available_quantity=0 THEN 1 ELSE 0 END) AS out_of_stock_count,'
             . 'COALESCE(SUM(available_quantity*average_cost),0) AS inventory_value,'
             . 'COUNT(DISTINCT product_id) AS products FROM inventory'
-            . ($storeId === null ? '' : ' WHERE store_id=?');
+            . ($storeId === null ? " WHERE (store_id IS NULL OR EXISTS (SELECT 1 FROM stores active_store WHERE active_store.id=inventory.store_id AND active_store.status='ACTIVE'))" : ' WHERE store_id=?');
         $statement = $this->database->prepare($sql);
         $statement->execute($storeId === null ? [] : [$storeId]);
         $row = $statement->fetch();

@@ -22,10 +22,10 @@ final class InventoryService
             throw new ApiException(404, 'not_found', 'Location not found');
         }
         if ($this->isGlobal($actor)) {
-            return $this->database->query('SELECT id,code,name,address,status FROM stores ORDER BY name')->fetchAll();
+            return $this->database->query('SELECT id,code,name,address,status FROM stores WHERE status=\'ACTIVE\' ORDER BY name')->fetchAll();
         }
         $storeId = $this->salesStore($actor);
-        $statement = $this->database->prepare('SELECT id,code,name,address,status FROM stores WHERE id=?');
+        $statement = $this->database->prepare('SELECT id,code,name,address,status FROM stores WHERE id=? AND status=\'ACTIVE\'');
         $statement->execute([$storeId]);
         return $statement->fetchAll();
     }
@@ -38,6 +38,7 @@ final class InventoryService
             throw new ApiException(422, 'validation_error', 'Invalid page or page size');
         }
         [$where, $params] = $this->scope($actor);
+        $where[] = "(i.store_id IS NULL OR EXISTS (SELECT 1 FROM stores active_store WHERE active_store.id=i.store_id AND active_store.status='ACTIVE'))";
         foreach (['store_id' => 'i.store_id', 'warehouse_id' => 'i.warehouse_id',
             'product_id' => 'i.product_id'] as $key => $column) {
             if (isset($query[$key]) && trim((string) $query[$key]) !== '') {
@@ -93,7 +94,7 @@ final class InventoryService
             . '(SELECT MAX(m.created_at) FROM inventory_movements m WHERE m.inventory_id=i.id) AS last_movement_at '
             . 'FROM inventory i JOIN products p ON p.id=i.product_id JOIN categories c ON c.id=p.category_id '
             . 'LEFT JOIN stores s ON s.id=i.store_id LEFT JOIN warehouses w ON w.id=i.warehouse_id '
-            . 'ORDER BY p.name,i.id');
+            . "WHERE (i.store_id IS NULL OR s.status='ACTIVE') ORDER BY p.name,i.id");
         return array_map($this->serialize(...), $statement->fetchAll());
     }
 
@@ -104,10 +105,10 @@ final class InventoryService
             . 'COALESCE(SUM(i.available_quantity),0) AS available_units,COALESCE(SUM(i.reserved_quantity),0) AS reserved_units,'
             . 'SUM(i.available_quantity=0) AS out_of_stock_count,'
             . 'SUM(i.available_quantity>0 AND i.available_quantity<=p.reorder_level) AS low_stock_count,'
-            . 'COUNT(*) AS stock_rows FROM inventory i JOIN products p ON p.id=i.product_id')->fetch();
+            . "COUNT(*) AS stock_rows FROM inventory i JOIN products p ON p.id=i.product_id WHERE (i.store_id IS NULL OR EXISTS (SELECT 1 FROM stores active_store WHERE active_store.id=i.store_id AND active_store.status='ACTIVE'))")->fetch();
         $rows = $this->database->query('SELECT i.id,p.sku,p.name,i.available_quantity,'
             . '(SELECT MAX(m.created_at) FROM inventory_movements m WHERE m.inventory_id=i.id) AS last_movement_at '
-            . 'FROM inventory i JOIN products p ON p.id=i.product_id ORDER BY i.available_quantity DESC,p.name')->fetchAll();
+            . "FROM inventory i JOIN products p ON p.id=i.product_id WHERE (i.store_id IS NULL OR EXISTS (SELECT 1 FROM stores active_store WHERE active_store.id=i.store_id AND active_store.status='ACTIVE')) ORDER BY i.available_quantity DESC,p.name")->fetchAll();
         $compact = static fn (array $row): array => ['inventory_id' => $row['id'], 'sku' => $row['sku'],
             'name' => $row['name'], 'quantity' => (int) $row['available_quantity']];
         $oldest = gmdate('Y-m-d H:i:s', time() - 90 * 86400);
@@ -118,7 +119,7 @@ final class InventoryService
             $column = $location . '_id';
             $query = $db->query("SELECT l.name AS location,COALESCE(SUM(i.available_quantity),0) AS quantity,"
                 . "COALESCE(SUM(i.available_quantity*i.average_cost),0) AS value FROM inventory i "
-                . "JOIN {$table} l ON l.id=i.{$column} GROUP BY l.id,l.name ORDER BY l.name");
+                . "JOIN {$table} l ON l.id=i.{$column} AND l.status='ACTIVE' GROUP BY l.id,l.name ORDER BY l.name");
             return array_map(static fn (array $row): array => ['location' => $row['location'],
                 'quantity' => (int) $row['quantity'], 'value' => $row['value']], $query->fetchAll());
         };

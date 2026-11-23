@@ -16,7 +16,7 @@ final class ValuationService
         if (!array_intersect(['OWNER', 'MANAGER'], $actor['roles'] ?? [])) {
             throw new ApiException(403, 'AUTH_FORBIDDEN', 'Inventory valuation is restricted');
         }
-        $where = ['1=1']; $params = [];
+        $where = ["(i.store_id IS NULL OR EXISTS (SELECT 1 FROM stores active_store WHERE active_store.id=i.store_id AND active_store.status='ACTIVE'))"]; $params = [];
         foreach (['store_id', 'warehouse_id'] as $field) {
             if (isset($query[$field]) && $query[$field] !== '') {
                 if (!is_string($query[$field]) || preg_match('/^[0-9a-fA-F-]{36}$/D', $query[$field]) !== 1) {
@@ -35,7 +35,7 @@ final class ValuationService
             $s = $this->database->prepare('SELECT l.id,l.name,l.code,COALESCE(SUM(i.available_quantity),0) AS total_units,'
                 . 'COALESCE(SUM(i.available_quantity*p.selling_price),0) AS selling_value '
                 . "FROM {$table} l LEFT JOIN inventory i ON i.{$kind}_id=l.id LEFT JOIN products p ON p.id=i.product_id "
-                . 'WHERE ' . implode(' AND ', $where) . ' GROUP BY l.id,l.name,l.code ORDER BY l.name');
+                . "WHERE l.status='ACTIVE' AND " . implode(' AND ', $where) . ' GROUP BY l.id,l.name,l.code ORDER BY l.name');
             $s->execute($params);
             foreach ($s->fetchAll() as $row) $locations[] = ['id' => $row['id'], 'kind' => $kind,
                 'name' => $row['name'], 'code' => $row['code'], 'total_units' => (int)$row['total_units'],

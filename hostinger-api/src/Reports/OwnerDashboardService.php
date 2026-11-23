@@ -42,14 +42,14 @@ final class OwnerDashboardService
             . 'COALESCE(SUM(i.available_quantity=0),0) AS out_of_stock_count,'
             . 'COALESCE(SUM(CASE WHEN i.warehouse_id IS NOT NULL THEN i.available_quantity ELSE 0 END),0) AS godown_units,'
             . 'COALESCE(SUM(CASE WHEN i.store_id IS NOT NULL THEN i.available_quantity ELSE 0 END),0) AS shop_units '
-            . 'FROM inventory i JOIN products p ON p.id=i.product_id')->fetch();
+            . "FROM inventory i JOIN products p ON p.id=i.product_id WHERE (i.store_id IS NULL OR EXISTS (SELECT 1 FROM stores active_store WHERE active_store.id=i.store_id AND active_store.status='ACTIVE'))")->fetch();
         $trendRows = $this->rows("SELECT DATE(created_at) AS date,COALESCE(SUM(grand_total),0) AS revenue,COUNT(*) AS orders "
             . "FROM invoices WHERE invoice_status='COMPLETED' AND created_at>=? AND created_at<? "
             . 'GROUP BY DATE(created_at) ORDER BY date', [$start, $end]);
         $stores = $this->rows("SELECT s.id AS store_id,s.name AS store_name,COUNT(inv.id) AS orders,"
             . "COALESCE(SUM(inv.grand_total),0) AS net_sales FROM stores s "
             . "LEFT JOIN invoices inv ON inv.store_id=s.id AND inv.invoice_status='COMPLETED' "
-            . 'AND inv.created_at>=? AND inv.created_at<? GROUP BY s.id,s.name ORDER BY s.name', [$start, $end]);
+            . "AND inv.created_at>=? AND inv.created_at<? WHERE s.status='ACTIVE' GROUP BY s.id,s.name ORDER BY s.name", [$start, $end]);
         $products = $this->rows("SELECT ii.product_id,ii.product_name_snapshot AS product_name,ii.sku_snapshot AS sku,"
             . 'SUM(ii.quantity) AS quantity,COALESCE(SUM(ii.line_total),0) AS net_sales,'
             . 'COALESCE(SUM(ii.quantity*ii.unit_cost_snapshot),0) AS cost '

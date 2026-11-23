@@ -58,6 +58,9 @@ final class CorrectionService
                     }
                     return $this->getAdjustment($prior['id']);
                 }
+                $shopIds=$this->database->prepare('SELECT DISTINCT store_id FROM inventory WHERE id IN ('.implode(',',array_fill(0,count($normalized),'?')).') AND store_id IS NOT NULL ORDER BY store_id');
+                $shopIds->execute(array_keys($normalized));
+                foreach($shopIds->fetchAll(PDO::FETCH_COLUMN) as $shopId) \Anicraze\Locations\StoreAvailability::requireActive($this->database,$shopId,true);
                 $id = Uuid::v4();
                 $this->database->prepare('INSERT INTO stock_adjustments (id,reference_number,request_hash,reason,created_by_id) VALUES (?,?,?,?,?)')
                     ->execute([$id, $reference, $hash, $reason, $actor['id']]);
@@ -136,6 +139,8 @@ final class CorrectionService
         $movementKey = 'damage:' . $key;
         $reference = trim($reference);
         return Connection::transaction($this->database, function () use ($actor, $inventoryId, $quantity, $movementKey, $reference, $remarks): array {
+            $shop=$this->database->prepare('SELECT store_id FROM inventory WHERE id=?');$shop->execute([$inventoryId]);$shopId=$shop->fetchColumn();
+            if(is_string($shopId)) \Anicraze\Locations\StoreAvailability::requireActive($this->database,$shopId,true);
             $stock = $this->database->prepare('SELECT id,product_id,available_quantity,damaged_quantity,average_cost FROM inventory WHERE id=? FOR UPDATE');
             $stock->execute([$inventoryId]);
             $row = $stock->fetch();

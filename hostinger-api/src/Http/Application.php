@@ -78,6 +78,7 @@ final class Application
         $directoryPath = $path === '/api/v1/employees';
         $dashboardPath = $path === '/api/v1/dashboard/owner';
         $stockEntryPath = $path === '/api/v1/stock-entries' || str_starts_with((string)$path, '/api/v1/stock-entries/');
+        $lifecyclePath = $path === '/api/v1/store-management' || str_starts_with((string)$path, '/api/v1/store-management/');
         $transferPath = is_string($path) && ($path === '/api/v1/stock-transfers' || str_starts_with($path, '/api/v1/stock-transfers/'));
         $inventoryPath = is_string($path) && ($path === '/api/v1/inventory'
             || $path === '/api/v1/inventory/transactions' || $path === '/api/v1/inventory/ledger'
@@ -89,7 +90,7 @@ final class Application
             || $path === '/api/v1/invoices' || str_starts_with($path, '/api/v1/invoices/'));
         $reportPath = is_string($path) && str_starts_with($path, '/api/v1/reports/');
         $schedulePath = is_string($path) && ($path === '/api/v1/report-schedules' || str_starts_with($path, '/api/v1/report-schedules/'));
-        if (!in_array($path, $activeAuthPaths, true) && !$productPath && !$referencePath && !$receiptPath && !$supplierPath && !$payablePath && !$notificationPath && !$directoryPath && !$dashboardPath && !$stockEntryPath && !$transferPath && !$inventoryPath && !$correctionPath && !$billingPath && !$reportPath && !$schedulePath) {
+        if (!in_array($path, $activeAuthPaths, true) && !$productPath && !$referencePath && !$receiptPath && !$supplierPath && !$payablePath && !$notificationPath && !$directoryPath && !$dashboardPath && !$stockEntryPath && !$transferPath && !$lifecyclePath && !$inventoryPath && !$correctionPath && !$billingPath && !$reportPath && !$schedulePath) {
             Response::error(404, 'not_implemented', 'Endpoint not implemented in Hostinger candidate', $requestId);
             return;
         }
@@ -158,6 +159,20 @@ final class Application
                 if ($method === 'POST' && $path === '/api/v1/suppliers') {
                     Response::success($suppliers->create($actor, Request::json()), 'Supplier created', 201);
                     return;
+                }
+            }
+            if ($lifecyclePath) {
+                $lifecycle = new \Anicraze\Locations\StoreLifecycleService($database);
+                \Anicraze\Locations\StoreLifecycleService::owner($actor);
+                if ($method === 'GET' && $path === '/api/v1/store-management') { Response::success($lifecycle->listing($actor)); return; }
+                if (preg_match('#^/api/v1/store-management/([0-9a-fA-F-]{36})/(retirement-preview|retire|event-return-preview|event-return|reopen)$#D', $path, $matches)) {
+                    [$unused,$storeId,$action]=$matches;
+                    $events=new \Anicraze\Inventory\EventReturnService($database);
+                    if ($method==='GET' && $action==='retirement-preview') { Response::success($lifecycle->preview($actor,$storeId)); return; }
+                    if ($method==='GET' && $action==='event-return-preview') { Response::success($events->preview($actor,$storeId)); return; }
+                    if ($method==='POST' && $action==='retire') { Response::success($lifecycle->retire($actor,$storeId,Request::json())); return; }
+                    if ($method==='POST' && $action==='event-return') { Response::success($events->create($actor,$storeId,Request::json()),'Event stock returned',201); return; }
+                    if ($method==='POST' && $action==='reopen') { Response::success($lifecycle->reopen($actor,$storeId,Request::json())); return; }
                 }
             }
             if ($payablePath) {

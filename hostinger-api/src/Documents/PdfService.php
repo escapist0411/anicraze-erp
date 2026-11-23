@@ -54,8 +54,8 @@ final class PdfService
     public function transfer(array $actor, string $id): string
     {
         $data = (new TransferService($this->database))->get($actor, $id);
-        $source = $this->location('warehouses', $data['source_warehouse_id']);
-        $target = $this->location('stores', $data['target_store_id']);
+        $source = $data['source_store_id'] !== null ? $this->location('stores', $data['source_store_id']) : $this->location('warehouses', $data['source_warehouse_id']);
+        $target = $data['target_warehouse_id'] !== null ? $this->location('warehouses', $data['target_warehouse_id']) : $this->location('stores', $data['target_store_id']);
         $rows = '';
         $total = 0;
         foreach ($data['items'] as $index => $item) {

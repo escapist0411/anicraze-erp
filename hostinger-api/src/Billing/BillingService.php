@@ -19,6 +19,7 @@ final class BillingService
     public function products(array $actor, string $storeId, ?string $query = null, ?string $barcode = null): array
     {
         $this->assertStore($actor, $storeId);
+        \Anicraze\Locations\StoreAvailability::requireActive($this->database,$storeId);
         $sql = "SELECT i.id AS inventory_id,i.product_id,p.sku,p.barcode,p.name,p.selling_price,i.available_quantity
             FROM inventory i JOIN products p ON p.id=i.product_id
             WHERE i.store_id=? AND p.status='ACTIVE' AND i.available_quantity>0";
@@ -58,6 +59,7 @@ final class BillingService
             throw new ApiException(422, 'validation_error', 'Invalid bill');
         }
         $this->assertStore($actor, $storeId);
+        \Anicraze\Locations\StoreAvailability::requireActive($this->database,$storeId);
         $items = [];
         foreach ($body['items'] as $item) {
             $id = $item['inventory_id'] ?? null;
@@ -104,6 +106,7 @@ final class BillingService
                 }
                 return $this->get($actor, $existing['id']);
             }
+            \Anicraze\Locations\StoreAvailability::requireActive($this->database,$storeId,true);
             $stockStatement = $this->database->prepare('SELECT i.*,p.name,p.sku,p.selling_price,p.status FROM inventory i JOIN products p ON p.id=i.product_id WHERE i.id=? AND i.store_id=? FOR UPDATE');
             $stock = [];
             $subtotal = 0;
