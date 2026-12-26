@@ -17,16 +17,7 @@ cd backend
 .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 
-The seed is idempotent. Credentials below are development-only:
-
-| Role | Email | Password |
-|---|---|---|
-| OWNER | owner@anicraze.com | `LOCAL_OWNER_PASSWORD` |
-| MANAGER | manager@anicraze.com | `LOCAL_MANAGER_PASSWORD` |
-| ACCOUNTANT | accountant@anicraze.com | `LOCAL_ACCOUNTANT_PASSWORD` |
-| INVENTORY | inventory@anicraze.com | `LOCAL_INVENTORY_PASSWORD` |
-| SALES | sales@anicraze.com | `LOCAL_SALES_PASSWORD` |
-| HR | hr@anicraze.com | `LOCAL_HR_PASSWORD` |
+The legacy seed is for an isolated local database. Configure a fresh local password for each development account in the ignored environment file using the variables in `.env.example`. Keep demo seeding disabled in deployments.
 
 ### Default matrix
 
@@ -60,14 +51,7 @@ Role permission assignment supports `mode: "replace"` (the default) or `mode: "a
 
 Open `http://127.0.0.1:8000/api/v1/docs`. Login as owner, copy the access token into Swagger authorization, list users, create a manager, assign MANAGER, inspect effective permissions, suspend the user and verify login rejection, reactivate it, verify the manager receives 403 on user-management routes, then login as owner and revoke the manager sessions.
 
-```bash
-curl -X POST http://127.0.0.1:8000/api/v1/auth/login \
-  -H 'Content-Type: application/json' \
-  -d '{"email":"owner@anicraze.com","password":"<LOCAL_OWNER_PASSWORD>","remember_me":false}'
-
-curl http://127.0.0.1:8000/api/v1/users \
-  -H 'Authorization: Bearer ACCESS_TOKEN'
-```
+Authenticate through the local Swagger sign-in form using the credentials created for that local database. Use the resulting session token only in that local session.
 
 Common errors include `AUTH_PERMISSION_DENIED` (403), `USER_NOT_FOUND` (404), duplicate email/employee code (409), protected final owner/system resources (409), and password-policy failures (422). Passwords, token hashes, reset tokens and internal secrets are never returned or audited.
 
