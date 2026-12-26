@@ -63,3 +63,21 @@ backend/scripts/generate_pdf_review_pack.py
 backend/scripts/generate_pdf_review_v2.py
 backend/scripts/inspect_pdf_review_v2.py
 backend/scripts/validate_pdf_review_pack.py
+
+# Local handover files, deployment archives, private exports, and dumps
+*.sql.gz
+*.sql.zst
+*.backup
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+/*_prod_*.sql
+/*-backup*.sql
+backups/
+exports/
+stock-verification-exports/
+secure-handover/
+*.age
+id_ed25519
+id_rsa
